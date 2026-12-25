@@ -52,9 +52,12 @@
       padding: 0 14px;
     }
     #maincontent { max-width: 42em; margin-top: 70px; }
-    h1 { font-size: 1.5rem; font-weight: 400; line-height: 1.65; margin: 0 0 1rem; }
-    h2 { font-size: 1rem; font-weight: 400; line-height: 1.8; margin: 1.35rem 0 0.35rem; }
-    ul { margin: 0.35rem 0 1rem; padding-left: 1.5rem; }
+    h1 { font-size: 1.5rem; font-weight: 500; line-height: 1.35; margin: 0 0 1rem; }
+    h2 { font-size: 1.125rem; font-weight: 600; line-height: 1.4; margin: 2.25rem 0 0.65rem; }
+    h2 + p { margin-top: 0; }
+    [id] { scroll-margin-top: 1.5rem; }
+    ul { margin: 0.35rem 0 1rem; padding-left: 1.35rem; }
+    li + li { margin-top: 0.55rem; }
     a { color: #0000EE; text-decoration: underline; }
     a:visited { color: #551A8B; }
     footer { margin-top: 2.5rem; font-size: 0.875rem; color: #555; }
@@ -149,34 +152,31 @@
 
     <p>I find it a bit odd that I can get an AI to build an entire app for me and still have to explain why we decided against a particular feature a week ago. Chances are I’ve already written that down somewhere on the same computer. I’d quite like to be able to point it there once and get on with my work.</p>
 
-    <h2 id="about">A little about me</h2>
-    <p>I taught myself HTML when I was twelve by trying to recreate the Yahoo homepage in Microsoft FrontPage. We had a dial-up connection at the time. I remember being quite taken by the idea that I could put something on the internet without having to ask anyone for permission.</p>
+    <h2 id="about">How I got started</h2>
+    <p>When I was twelve, I tried to recreate the Yahoo homepage in Microsoft FrontPage. We had a dial-up connection and I taught myself enough HTML to get by. I remember being quite taken by the idea that I could put something on the internet without having to ask anyone for permission.</p>
 
     <p>I went on to study Computer Systems Engineering at Newcastle University. While I was there, I worked in store operations at Marks &amp; Spencer.</p>
 
+    <h2 id="work">What I’ve worked on</h2>
     <p>One of the things I’ve enjoyed most about building software is getting to learn how other people do their jobs. I doubt I’d have learnt much about how a hospital buys its supplies or how someone finances a used motorcycle otherwise.</p>
     <ul>
-      <li>I started out at Livemobs and later founded Hash.me. We were trying to figure out how to get a message to someone over email, SMS or Twitter, depending on where they were available.</li>
+      <li>I started out at Livemobs and later founded Hash.me. We were trying to figure out how best to reach someone over email, SMS or Twitter, depending on where they were available.</li>
       <li>I did some product consulting for Sony Pictures Television, SAP and The Indian Express. I then started Ducktile Labs to help publishers personalise what people saw on their websites, apps and kiosks.</li>
       <li>At Venture Foundry, I helped get <a href="https://creditmate.in">CreditMate</a> off the ground. We made it easier for people to get a loan to buy a second-hand two-wheeler.</li>
       <li>At <a href="https://aknamed.com">Aknamed</a>, I worked on software hospitals used to buy medical supplies. We also built a little device called the Vector Box to keep data in sync with hospital systems.</li>
       <li>I co-founded <a href="https://kawa.space">Kawa Space</a>, where I worked on product and systems design for Earth observation satellites.</li>
     </ul>
 
-    <p>Outside of work, I play the drums a little.</p>
+    <h2 id="ideas">Two questions at Ondevice</h2>
+    <p>How much of what my AI has learnt about me can I take with me when I switch models? I’m quite happy to try a better model. I’m less keen on having to introduce myself all over again.</p>
 
-    <h2 id="ideas">A few things I keep coming back to</h2>
-    <ul>
-      <li>I’d like to be able to change the AI I use as easily as I change my browser. I’m quite happy to try a better model. I’m less keen on having to introduce myself to it all over again.</li>
-      <li>Every time I copy a tracking number from an email and paste it into a courier’s website, I wonder why I’m the one integrating the two systems.</li>
-      <li>When someone writes about a company they’ve built, I’m usually most interested in what they got wrong, how long it took them to realise it and what they did about it.</li>
-      <li>One of my favourite engineering problems is figuring out how to get the same result with a fraction of the computing power. It changes who can afford to use what you’ve built.</li>
-    </ul>
+    <p>How small can we make a model before the quality of its work suffers? If you can get it to run on a computer someone already owns, you change who can afford to use it.</p>
 
-    <h2 id="writing">Writing and getting in touch</h2>
-    <p>I write occasionally on <a href="https://ondeviceguy.substack.com">Substack</a>. I’ve collected <a href="/insights.html">my essays and notes</a> here, including a few on <a href="/insights.html#local-ai">running AI locally</a> and <a href="/insights.html#ai-business-models">how AI companies make money</a>. Some of my older pieces are on <a href="https://balamenon.substack.com">my old Substack</a> and <a href="https://medium.com/@balamenon">Medium</a>.</p>
+    <h2 id="writing">Writing and other interests</h2>
+    <p>I play the drums a little. I also write on <a href="https://ondeviceguy.substack.com">Substack</a>. I’ve put together <a href="/insights.html">my notes and essays</a>, including pieces on <a href="/insights.html#local-ai">what a computer should remember</a> and <a href="/insights.html#ai-business-models">who pays for the advice an AI gives you</a>. Some of my earlier writing is on <a href="https://balamenon.substack.com">my old Substack</a> and <a href="https://medium.com/@balamenon">Medium</a>.</p>
 
-    <p>You can find me on <a href="https://x.com/balamuralimenon">X</a> and <a href="https://github.com/balamenon">GitHub</a>. If you’d like to get in touch, please write to me at <!--email_off--><a href="mailto:bala@ondevice.xyz">bala@ondevice.xyz</a><!--/email_off-->.</p>
+    <h2 id="contact">Get in touch</h2>
+    <p>If you’ve been working on similar problems, I’d love to hear what you’ve tried, particularly the things that didn’t work. You can write to me at <!--email_off--><a href="mailto:bala@ondevice.xyz">bala@ondevice.xyz</a><!--/email_off--> or find me on <a href="https://x.com/balamuralimenon">X</a> and <a href="https://github.com/balamenon">GitHub</a>.</p>
   </main>
 
   <footer>

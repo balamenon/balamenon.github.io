@@ -6,15 +6,15 @@
 
 - [Biography](https://balamenon.com/#about): Bala studied Computer Systems Engineering at Newcastle University. His earlier work includes lending software at CreditMate, hospital procurement at Aknamed and Earth observation satellites at Kawa Space.
 - [Current work](https://balamenon.com/): At Ondevice, Bala is exploring how AI can learn from everyday work on a computer the user owns.
-- [Contact and profiles](https://balamenon.com/#writing): Email, GitHub, X, Substack and Medium.
+- [Contact and profiles](https://balamenon.com/#contact): Email, GitHub and X.
 
 ## Essays and notes
 
 - [Writing archive](https://balamenon.com/insights.html#archive-heading): Publication dates and links to the original essays and posts.
-- [Local AI](https://balamenon.com/insights.html#local-ai): Latency, inference costs, offline access and control over personal data.
-- [AI business models](https://balamenon.com/insights.html#ai-business-models): Advertising, completed tasks and services for AI agents.
+- [Local AI](https://balamenon.com/insights.html#local-ai): How long a computer should remember a preference and who can use it.
+- [AI business models](https://balamenon.com/insights.html#ai-business-models): How booking commissions can affect the advice an assistant gives.
 - [Software engineering](https://balamenon.com/insights.html#software-engineering): Who pays for AI tools and how they change the work of engineers.
-- [Working notes](https://balamenon.com/insights.html#drive-heading): Personal context, product design and advertising.
+- [Hospital software](https://balamenon.com/insights.html#healthcare-and-distribution): How a small change to a form can add up to hours of work for hospital staff.
 - [Detailed profile and writing index](https://balamenon.com/llms-full.txt): Career history, summaries of Bala’s views and sources for individual pieces.
 
 ## Selected writing

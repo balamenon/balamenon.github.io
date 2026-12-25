@@ -11,89 +11,27 @@ X: https://x.com/balamuralimenon
 
 ---
 
-## 1. Biography & Venture History
+## Background
 
-Bala Menon taught himself HTML at age 12 in May 2000 on a Pentium III and rationed Satyam Infoway dial-up vouchers, cloning Yahoo's homepage in FrontPage. He has built products and startups across telecom, media, fintech, healthcare, space technology, and AI, writing frameworks to clarify his own thinking and share reusable mental models with others.
+Bala Menon taught himself HTML at twelve by trying to recreate Yahoo’s homepage in Microsoft FrontPage. He studied Computer Systems Engineering at Newcastle University (2005 to 2008) and worked in store operations at Marks & Spencer.
 
-- **Education (2005-2008):** BEng (Hons) in Computer Systems Engineering, Newcastle University, UK. Worked in store operations as Business Operations Manager at Marks & Spencer, UK (Jan 2007 - Mar 2008).
-- **Livemobs (Aug 2008 - Nov 2009):** Partner. Built an embeddable service-routing chat interface across partner websites.
-- **Hash.me (Sep 2009 - Aug 2011):** Founder and CEO. Built a presence-led message routing platform across email, SMS, and social channels (UK telecom value-added services), backed by the UKTI Global Entrepreneur Programme and associated with publication `WO2011051963A2` (*System and method for enabling communication between users*).
-- **Independent Product & Experience Consulting (Jul 2011 - Sep 2012):** Worked with Sony Pictures Television (automating production, post-production, and digital distribution to over one million users and helping create PIX Movie Club), SAP, and Indian Express.
-- **Ducktile Labs (Nov 2012 - Apr 2015):** Founder and CPO. Built an embeddable content personalization platform operating across web, mobile apps, and touch kiosks, individually personalizing news stories across partner publisher sites.
-- **Venture Foundry & CreditMate (2016):** Head of Product Management and Strategy at Venture Foundry (Feb - Aug 2016). Conceptualized, built, and launched CreditMate (https://creditmate.in), India's consumer lending platform for used two-wheelers, from paper concept to live launch and seed funding in three months. CreditMate was later acquired by Paytm.
-- **Aknamed (2018+):** Core team and director at Akna Medical / Aknamed (https://aknamed.com), building a hospital supply-chain procurement and consumption-analytics platform anchored by Vector Box, an on-premise "computer-on-a-stick" tailing local hospital SQL logs into a normalized data stream synchronized selectively to the cloud. Aknamed was later acquired by API Holdings (PharmEasy).
-- **Kawa Space:** Co-founder (https://kawa.space). Worked on product and systems architecture for modular, software-defined earth-observation satellites (3U bus, onboard software, ground stations, and inter-satellite data exchange) designed for post-launch reconfigurability.
-- **Ondevice (Current):** Founder (https://ondevice.xyz). Working on local AI that keeps personal context on the user’s own hardware as the models they use change.
+He joined Livemobs in 2008 and founded Hash.me in 2009. The service routed messages across email, SMS and social networks. After consulting for Sony Pictures Television, SAP and The Indian Express, he founded Ducktile Labs in 2012 to build software for publishers.
 
----
+In 2016, he led product and strategy at Venture Foundry and helped launch [CreditMate](https://creditmate.in), a lending platform for used two-wheelers. At [Aknamed](https://aknamed.com) he worked on hospital procurement software and the Vector Box, a device that kept procurement records in sync with a hospital’s existing systems.
 
-## 2. Synthesized Insights from Substack (`ondeviceguy.substack.com` & `balamenon.substack.com`)
+He co-founded [Kawa Space](https://kawa.space), where he worked on product and systems design for Earth observation satellites. He is now building [Ondevice](https://ondevice.xyz).
 
-Across 18 essays published on `ondeviceguy.substack.com` (Sep 2025 - Apr 2026) and earlier 2023 writing on `balamenon.substack.com` and Medium, six recurring arguments emerge:
+## Notes by Bala Menon
 
-### 2.1 AI is being rented, not democratized — shifting leverage to tool ownership and judgment
-- **Access is not enough** (`2026-02-23`, https://ondeviceguy.substack.com/p/access-is-not-enough): Search gave everyone a free library and education charged once, whereas "AI follows you home" with recurring token bills that scale directly with task complexity and ambition. As basic craft becomes commodity output, advantage moves toward those who can keep paying for compute ("We are not democratizing intelligence. We are renting it").
-- **The Software Engineer's New Reality** (`2026-04-05`, https://ondeviceguy.substack.com/p/the-software-engineers-new-reality): Enterprise procurement moves too slowly for fast-evolving AI development workflows, pushing serious engineers to pay hundreds of dollars monthly out of pocket for their own AI toolkits like tradespeople buying their own tools. This creates tax asymmetries for salaried engineers while shifting core engineering value from syntax to judgment and tool fluency.
-- **Fiverr: the next assembly line for AI built products** (`2025-09-16`, https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for): Even as coding agents proliferate, software creation still needs human-in-the-loop assembly lines of specialists handling PRDs, systems architecture, debugging "vibe-coded slop," and DevOps.
+- [How long should a computer remember something?](https://balamenon.com/insights.html#local-ai) An airline seat preference may last for years. A request for extra luggage may only apply to one flight.
+- [A little box in a hospital](https://balamenon.com/insights.html#healthcare-and-distribution) A product team can estimate the time a new feature will cost its users alongside the time it takes to build.
+- [What if the best advice is to keep my booking?](https://balamenon.com/insights.html#ai-business-models) When an assistant earns a booking commission, it can go unpaid for advice that saves a traveller money.
+- [Who buys the tools?](https://balamenon.com/insights.html#software-engineering) What would make an engineer keep paying for a coding tool after their employer offers a competing one?
+- [What you can tell from a founder’s bio](https://balamenon.com/insights.html#credibility) A design decision and the disagreement around it can reveal more than a job title.
+- [A good reason to leave a website](https://balamenon.com/insights.html#discovery) A reader who leaves a feed may have found a writer they will follow for years.
+- [The price of getting nowhere](https://balamenon.com/insights.html#long-term-decisions) How does paying for each attempt affect someone learning to write software?
 
-### 2.2 Centralization in computing is always temporary
-- **The Internet of Intelligence: A Thesis and Playbook for Edge AI** (`2025-11-03`, https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis): Cloud-only AI hits walls on latency physics (42ms autonomous loops vs. 200-300ms cloud round-trips), unit economics ($6M/month inference burn at 10M DAU), offline reliability, privacy, and local context. The essay lays out a technical playbook spanning quantization, pruning, distillation, NPU acceleration, TinyML, federated learning, differential privacy, hybrid edge-cloud routing, and multi-device "Swarm Intelligence."
-- **When The Internet Stops Being Free** (`2025-12-03`, https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free): The ad-supported web turns users into tenants ("a place that inhabits us"). Local personal data vaults with selective, revocable permissions reverse that relationship, reducing platforms to interchangeable utilities and making privacy default rather than a paid tier.
-- **2023 Foundations (`balamenon.substack.com`)**: Earlier posts *The Peer-to-Peer Economy* (`2023-02-20`) and *Technology as a co-pilot to your decision-making* (`2023-02-23`) explored decentralized peer-to-peer networks and assistive technology as cognitive augmentation.
-
-### 2.3 The product of AI isn't intelligence — it's agency, monetized through invisible plumbing
-- **AI won't make money selling itself, it'll make money selling you** (`2025-09-05`, https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself): You cannot compete with free OS- or search-bundled intelligence; monetization shifts to embedded task ads, transactional affiliate commissions, and per-query licensing, creating leverage for B2B action-fulfillment APIs.
-- **The AI Monetization Blueprint (the only one that works)** (`2025-11-01`, https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the): Sparks from booking complex travel across dozens of browser tabs lead to the thesis that "the true product of AI was not intelligence. It was agency." Maps a three-pillar Action Economy flywheel—native Ads, outcome-based Actions (measured by Successful Actions Completed, SAC), and headless Agent-first APIs—paired with unified identity/payment trust, city-planner governance, privacy-minimizing agent proxies, and on-device federated learning.
-- **What the hell is an AI business model when we're all just tired of subscriptions?** (`2025-12-03`, https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model): Compares standalone AI chatbot subscriptions to "selling tickets to watch a rocket launch," concluding: "Monetize the action, not the answer. Become the invisible plumbing."
-
-### 2.4 Hard infrastructure and constraints beat model hype
-- **Forget AI. Healthcare's real problem is way simpler** (`2025-12-03`, https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem): Digital health stalls on longitudinal sensor cost, siloed non-interoperable wearable ecosystems (Garmin, Oura, Dexcom), and unstandardized metrics such as HRV rather than smarter models. Because sensor hardware is global while India enforces extreme price sensitivity and spotty connectivity, solving health data plumbing under Indian constraints unlocks global deployment.
-- **India needs its own demand generation engine** (`2025-12-28`, https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation): Indian consumer brands aiming globally are stuck renting geographically fragmented attention from Google and Meta tollbooths. Proposes five diaspora-owned infrastructure pillars: an interest/discovery graph, culturally contextual creator tooling, city/category community platforms, shared cross-border behavior data, and diaspora reputation/referral loops.
-
-### 2.5 Earned competence, costly human risk, and building without permission
-- **Manufactured Credibility** (`2026-03-24`, https://ondeviceguy.substack.com/p/manufactured-credibility): Examines how borrowed legitimacy from social proximity distorts hiring, capital allocation, and trust. Offers practical tests for counterfeits (confidence outrunning evidence, collapsing complexity into certainty, resisting detail) versus competence forged through concrete reps and reality feedback.
-- **The relevance trap** (`2026-02-24`, https://ondeviceguy.substack.com/p/the-relevance-trap): Contrasts insular status circles ("India's elite culture has an audience of exactly the people inside it") with idea- and problem-solving cultures where durable respect accrues to builders focused on real problems.
-- **Fleeting thoughts on authenticity** (`2026-02-21`, https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21): Defines authenticity as self-risk—closing the gap between private self and public performance at personal cost—arguing an LLM or `soul.md` prompt is "a costume not a soul" because it has nothing to lose.
-- **The Permission No One Gave Me** (`2025-11-01`, https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and), **A Promise to the Braver You** (`2025-10-31`, https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you), and **Your best stories should not already be behind you** (`2026-03-20`, https://ondeviceguy.substack.com/p/your-best-stories-should-not-already): Reflect on self-taught building outside institutional permission, daily persistence through doubt, and choosing inconvenient first-time experiences over safe nostalgia ("The archive is not the life.").
-
-### 2.6 Structural guardrails compound over short-term optimization
-- **The hidden cost of always choosing the cheapest option** (`2025-11-12`, https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing): Shows how early scarcity embeds a lifelong "can I afford this" survival reflex that produces value blindness and regret, outlining an eight-step framework to judge outcomes and cost-per-use before upfront price.
-- **The Republic's Guardrail** (`2025-11-02`, https://ondeviceguy.substack.com/p/the-republics-guardrail): Contrasts raw majoritarianism with constitutional republicanism across Athens, Rome, *Marbury v. Madison*, Ambedkar's constitutional morality, *Kesavananda Bharati*'s Basic Structure Doctrine, and French *laicite*, prescribing simulation-based civics, constitutional patriotism, local engagement, "slow politics," and civic friendship.
-- **How to think about building the next Google** (`2023-03-07`, https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b): Argues enduring companies progress through three phases: Efficiency Driver -> Essential Service -> Augmentative System (becoming an extension of user capability and identity).
-
----
-
-## 3. Synthesized Frameworks from Google Drive Working Notes
-
-Public-safe frameworks distilled from Bala Menon's private working notes:
-
-1. **You are the API between silos** (*Ondevice_OnePager_Final*, Feb 2026): Every day, people manually copy tracking IDs, re-enter preferences, and bridge disconnected apps. "The internet makes you do the work of integration. You are the API between silos... The internet was built for documents. The agentic web is being built for platforms. Ondevice is built for you."
-2. **IQ vs. Instinct — separating commoditized reasoning from sovereign context** (*Ondevice_OnePager_Final*, Feb 2026; *Ondevice: AI's Next Evolution*, Nov 2025; *What would I tell my friend that wants to use OnDevice?*, Apr 2025): Decouples commoditized reasoning weights (intellect / engine) from a user-held personal context graph and behavioral alignment—moving from sending data to distant models toward bringing models and alignment to the user's data so AI works *with* the user rather than merely *for* them.
-3. **Explicit intent over inferred surveillance** (*Reworking Advertising*, Apr 2025): Replaces third-party behavioral tracking and indiscriminate push notifications with user-held explicit intent and contextual verification ("No message without contextual legitimacy").
-4. **Foundational Internet & Product Axioms** (*Frameworks v0.1*, Apr 2021; *Augmentative Systems*, Mar 2023):
-   - *0-to-1 is painting, 1-to-100 is sculpting:* Early product creation is additive synthesis; scaling is disciplined subtraction.
-   - *Laziness as innovation:* "Desiring the same output but expending strictly less input"—tightening resource constraints around a fixed goal forces architectural breakthroughs.
-   - *Atomic value swaps & business-model-product fit:* Sustainable software clears both monetary and non-monetary swaps in every interaction; business-model-product fit matters alongside product-market fit.
-   - *Minimum viable bitrate & computing pendulums:* Each new medium enters in its lowest-bitrate, lossiest format (text) and gains fidelity with bandwidth; computing pendulums swing cyclically between centralization and decentralization.
-   - *Efficiency -> Essential Service -> Augmentative System:* Enduring tools evolve from saving time, to habitual loyalty, to cognitive extensions.
-5. **Context is local, subjective, and encoded via tacit experience** (*Context in AI*, May 2025): Formalizes `Context = (Language, Facts, Reasoning Rules)` and draws on Nonaka and Ashby's *Law of Requisite Variety* to show why stuffing static prompts cannot replace long-term, experience-grounded tacit memory.
-6. **Builder-first Venture Foundry & systematizing insights for reuse** (*Venture Foundry: A New Model*, Oct 2025; *Systematize Your Insights For Reuse*, Nov 2025; *Turn Your Brain Into A Library*, Nov 2025): Proposes moving venture funds beyond passive "capital and counsel" to build thesis-validating prototypes around live experiments ("shifts the fund's role from a picker to a builder"), and turning fleeting realizations into durable infrastructure ("An insight helps you once. A system helps you (and others) repeatedly, forever.").
-
----
-
-## 4. Synthesized Posts & Articles from X (`@balamuralimenon`)
-
-Five curated X posts and long-form X Articles:
-
-1. **AI monetization via ads, actions, and agents** (`2025-09-06`, https://x.com/balamuralimenon/status/1964101073255403618): "AI won't make money selling itself, it'll make money selling you; through ads, actions, and agent-driven transactions." Observations around Google's AI Mode show how difficult it is to compete with free, pushing agentic search toward native ads, action-based affiliate commissions, and agent-only B2B fulfillment APIs.
-2. **The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents** (`2026-01-13`, https://x.com/balamuralimenon/status/2010978753586086129): Sparked by planning a Lisbon trip across a dozen browser tabs ("I was the human API"), argues the true product of AI is agency rather than intelligence. Maps a three-pillar Action Economy flywheel: helpful native Ads funding free access, confirmed transactional Actions prioritizing fulfillment over referrals, and headless Agent-driven B2B APIs as the picks and shovels of the Agentic Age.
-3. **India needs its own demand generation engine** (`2026-01-13`, https://x.com/balamuralimenon/status/2010974330877067401): Argues Indian global consumer brands are forced to rent geographically fragmented attention on Google and Meta tollbooths. Outlines five infrastructure layers for cross-border Indian diaspora demand: (1) a diaspora interest graph and discovery layer, (2) diaspora content and creator infrastructure, (3) owned community platforms, (4) aggregated anonymized behavior data as a moat, and (5) diaspora referral and reputation systems.
-4. **AI can fake a soul, but it can never fake having something to lose** (`2026-02-21`, https://x.com/balamuralimenon/status/2025274745017827562): Defines authenticity as self-risk—closing the gap between private self and public performance at personal cost. Argues a `soul.md` prompt is a costume rather than a soul because an LLM has nothing to lose, leaving costly human signals (vulnerability, retractions, skin in the game) as the last credible currency in an AI-flooded trust collapse.
-5. **We broke discovery (and the web)** (`2026-07-13`, https://x.com/balamuralimenon/status/2076565581478957492): Explains how clickbait and feed algorithms killed serendipitous self-publishing because ad-supported feeds penalize outbound links. Changing internet discovery requires redesigning monetization and incentive engines rather than building clones like Mastodon or PeerTube; extends an open offer of time, capital, and expertise to builders creating successors to Alphabet and Meta discovery monetization.
-
----
-
-## 5. Complete Writing & Article Index
+## Writing archive
 
 ### X (`@balamuralimenon`)
 - 2026-07-13 — *We broke discovery (and the web)* — https://x.com/balamuralimenon/status/2076565581478957492
