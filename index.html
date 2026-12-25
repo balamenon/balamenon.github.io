@@ -1,844 +1,147 @@
 <!DOCTYPE html>
-<html lang="en-US">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://bala-notes-worker.menon-bala.workers.dev; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Balamurali Menon engineers foundational systems. Previously: Infrastructure for Media, Fintech, and Space. Now: Ondevice—The protocol for sovereign, local AI.">
-    <meta name="keywords" content="Balamurali Menon, Zero to One, Sovereign AI, Local Intelligence, Distributed Systems, Deep Tech, Protocol, Privacy Infrastructure, System Architecture">
-    <title>Balamurali Menon | Foundational Systems</title>
-    <link rel="icon" href="/favicon.png?v=2" type="image/png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..900&display=swap" rel="stylesheet">
-    
-    <!--<link rel="stylesheet" href="simple.min.css">-->
-    <script>
-        const CONTENT_API_BASE = "https://bala-notes-worker.menon-bala.workers.dev";
-        window.SITE_API_BASE = CONTENT_API_BASE;
-        window.TURNSTILE_SITE_KEY = "0x4AAAAAACiFtxhCQe41xVtR";
-        const FALLBACK_POSTS = [
-            {
-                title: "India needs its own demand generation engine",
-                link: "https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation",
-                description: "How to fix the Indian SaaS demand generation problem"
-            },
-            {
-                title: "When The Internet Stops Being Free",
-                link: "https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free",
-                description: "Owning our data could rewire the internet"
-            },
-            {
-                title: "What the hell is an AI business model when we’re all just tired of subscriptions?",
-                link: "https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model",
-                description: "On the exhausting grift of selling miracles, and how the real money gets made."
-            },
-            {
-                title: "Forget AI. Healthcare’s real problem is way simpler",
-                link: "https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem",
-                description: "The trillion dollar problem hiding in your smartwatch"
-            },
-            {
-                title: "The hidden cost of always choosing the cheapest option",
-                link: "https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing",
-                description: "Why minimizing cost often maximizes regret"
-            }
-        ];
-
-        function getParsedDate(value) {
-            if (!value) {
-                return null;
-            }
-
-            const parsed = new Date(value);
-            if (Number.isNaN(parsed.getTime())) {
-                return null;
-            }
-
-            return parsed;
-        }
-
-        function formatPubDate(value) {
-            const parsed = getParsedDate(value);
-            if (!parsed) {
-                return "";
-            }
-
-            return parsed.toLocaleDateString("en-US", {
-                day: "numeric",
-                month: "short",
-                year: "numeric"
-            });
-        }
-
-        function renderWritingSkeleton() {
-            const writingList = document.getElementById("writing-list");
-            if (!writingList) {
-                return;
-            }
-
-            writingList.innerHTML = "";
-            for (let i = 0; i < 6; i += 1) {
-                const li = document.createElement("li");
-                li.className = "writing-skeleton-item";
-
-                const title = document.createElement("div");
-                title.className = "writing-skeleton-line";
-                li.appendChild(title);
-
-                const desc = document.createElement("div");
-                desc.className = "writing-skeleton-line short";
-                li.appendChild(desc);
-
-                const meta = document.createElement("div");
-                meta.className = "writing-skeleton-line meta";
-                li.appendChild(meta);
-
-                writingList.appendChild(li);
-            }
-        }
-
-        function renderWritingPosts(posts, fallbackMessage) {
-            const writingList = document.getElementById("writing-list");
-            if (!writingList) {
-                return;
-            }
-
-            writingList.innerHTML = "";
-
-            function toSafeExternalUrl(value) {
-                if (typeof value !== "string" || value.trim() === "") {
-                    return null;
-                }
-                try {
-                    const parsed = new URL(value);
-                    if (parsed.protocol !== "https:") {
-                        return null;
-                    }
-                    return parsed.toString();
-                } catch {
-                    return null;
-                }
-            }
-
-            posts.forEach((post, index) => {
-                const safeLink = toSafeExternalUrl(post.link);
-                if (!safeLink) {
-                    return;
-                }
-
-                const li = document.createElement("li");
-                li.className = "writing-item";
-
-                const rowLink = document.createElement("a");
-                rowLink.className = "writing-row";
-                rowLink.href = safeLink;
-                rowLink.target = "_blank";
-                rowLink.rel = "noopener noreferrer";
-                rowLink.setAttribute("aria-label", `Open article: ${post.title}`);
-
-                const title = document.createElement("span");
-                title.className = "writing-row-title";
-                title.id = `writing-title-${index}`;
-                title.textContent = post.title;
-
-                const meta = document.createElement("span");
-                meta.className = "writing-row-meta";
-
-                const parsedDate = getParsedDate(post.pub_date);
-                if (parsedDate) {
-                    const date = document.createElement("time");
-                    date.className = "writing-row-date";
-                    date.dateTime = parsedDate.toISOString();
-                    date.textContent = formatPubDate(post.pub_date);
-                    meta.appendChild(date);
-                } else {
-                    const fallbackDate = document.createElement("span");
-                    fallbackDate.className = "writing-row-date";
-                    fallbackDate.textContent = "Recent";
-                    meta.appendChild(fallbackDate);
-                }
-
-                const source = document.createElement("span");
-                source.className = "writing-row-source";
-                source.textContent = "Substack";
-                meta.appendChild(source);
-
-                const icon = document.createElement("span");
-                icon.className = "writing-row-icon";
-                icon.textContent = "↗";
-                icon.setAttribute("aria-hidden", "true");
-                meta.appendChild(icon);
-
-                rowLink.appendChild(title);
-                rowLink.appendChild(meta);
-                li.appendChild(rowLink);
-                writingList.appendChild(li);
-            });
-
-            if (fallbackMessage) {
-                const msgLi = document.createElement("li");
-                msgLi.className = "writing-sync-note";
-                msgLi.textContent = fallbackMessage;
-                writingList.appendChild(msgLi);
-            }
-
-            const viewMoreLi = document.createElement("li");
-            viewMoreLi.className = "writing-all";
-            const viewMoreA = document.createElement("a");
-            viewMoreA.className = "writing-all-link";
-            viewMoreA.href = "https://ondeviceguy.substack.com";
-            viewMoreA.target = "_blank";
-            viewMoreA.rel = "noopener noreferrer";
-            viewMoreA.setAttribute("aria-label", "Open all writing on Substack");
-            viewMoreA.textContent = "All writing →";
-            viewMoreLi.appendChild(viewMoreA);
-            writingList.appendChild(viewMoreLi);
-        }
-
-        async function syncSubstackPosts() {
-            const endpoint = `${CONTENT_API_BASE}/api/substack/posts?limit=20`;
-            try {
-                const response = await fetch(endpoint, {
-                    headers: {
-                        "Accept": "application/json"
-                    }
-                });
-
-                if (!response.ok) {
-                    throw new Error(`Substack sync failed (${response.status})`);
-                }
-
-                const payload = await response.json();
-                if (!payload?.ok || !Array.isArray(payload.posts) || payload.posts.length === 0) {
-                    throw new Error("No posts available");
-                }
-
-                renderWritingPosts(payload.posts);
-            } catch (error) {
-                console.error("Could not sync Substack posts:", error);
-                renderWritingPosts(FALLBACK_POSTS, "Live sync unavailable. Showing fallback list.");
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            renderWritingSkeleton();
-            syncSubstackPosts();
-        });
-    </script>
-
-    <!-- SIMPLE CSS INLINE STARTS HERE -->
-    <style>
-        :root{--sans-font:-apple-system,BlinkMacSystemFont,"Avenir Next",Avenir,"Nimbus Sans L",Roboto,"Noto Sans","Segoe UI",Arial,Helvetica,"Helvetica Neue",sans-serif;--mono-font:Consolas,Menlo,Monaco,"Andale Mono","Ubuntu Mono",monospace;--standard-border-radius:5px;--border-width:1px;--bg:#FAF9F6;--accent-bg:#f5f7ff;--text:#2D2D2D;--text-light:#585858;--border:#898ea4;--accent:#0d47a1;--accent-hover:#1266e2;--accent-text:var(--bg);--code:#d81b60;--preformatted:#444;--marked:#fd3;--disabled:#efefef}@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#212121;--accent-bg:#2b2b2b;--text:#dcdcdc;--text-light:#ababab;--accent:#ffb300;--accent-hover:#ffe099;--accent-text:var(--bg);--code:#f06292;--preformatted:#ccc;--disabled:#111}img,video{opacity:.8}}*,:before,:after{box-sizing:border-box}textarea,select,input,progress{-webkit-appearance:none;-moz-appearance:none;appearance:none}html{font-family:var(--sans-font);scroll-behavior:smooth}body{color:var(--text);background-color:var(--bg);grid-template-columns:1fr min(45rem,90%) 1fr;margin:0;font-size:1.15rem;line-height:1.5;display:grid}body>*{grid-column:2}body>header{background-color:transparent;border-bottom:var(--border-width)solid var(--border);text-align:center;grid-column:1/-1;padding:0 .5rem 2rem}body>header>:only-child{margin-block-start:2rem}body>header h1{max-width:1200px;margin:1rem auto}body>header p{max-width:40rem;margin:1rem auto}main{padding-top:1.5rem}body>footer{color:var(--text-light);text-align:center;border-top:var(--border-width)solid var(--border);margin-top:4rem;padding:2rem 1rem 1.5rem;font-size:.9rem}h1{font-size:3rem}h2{margin-top:3rem;font-size:2.6rem}h3{margin-top:3rem;font-size:2rem}h4{font-size:1.44rem}h5{font-size:1.15rem}h6{font-size:.96rem}p{margin:1rem 0}p,h1,h2,h3,h4,h5,h6{overflow-wrap:break-word}h1,h2,h3{line-height:1.1}@media only screen and (width<=720px){h1{font-size:2.5rem}h2{font-size:2.1rem}h3{font-size:1.75rem}h4{font-size:1.25rem}}a,a:visited{color:var(--accent)}a:hover{text-decoration:none}button,.button,a.button,input[type=submit],input[type=reset],input[type=button]{border:var(--border-width)solid var(--accent);background-color:var(--accent);color:var(--accent-text);padding:.5rem .9rem;line-height:normal;text-decoration:none}.button[aria-disabled=true],input:disabled,textarea:disabled,select:disabled,button[disabled]{cursor:not-allowed;background-color:var(--disabled);border-color:var(--disabled);color:var(--text-light)}input[type=range]{padding:0}abbr[title]{cursor:help;text-decoration-line:underline;text-decoration-style:dotted}button:enabled:hover,.button:not([aria-disabled=true]):hover,input[type=submit]:enabled:hover,input[type=reset]:enabled:hover,input[type=button]:enabled:hover{background-color:var(--accent-hover);border-color:var(--accent-hover);cursor:pointer}.button:focus-visible,button:focus-visible:where(:enabled),input:enabled:focus-visible:where([type=submit],[type=reset],[type=button]){outline:2px solid var(--accent);outline-offset:1px}header nav{padding:3rem 0 0;font-size:1rem;line-height:2}header nav ul,header nav ol{flex-flow:wrap;place-content:space-around center;align-items:center;margin:0;padding:0;list-style-type:none;display:flex}header nav ul li,header nav ol li{display:inline-block}header nav a,header nav a:visited{border:var(--border-width)solid var(--border);border-radius:var(--standard-border-radius);color:var(--text);margin:0 .5rem 1rem;padding:.1rem 1rem;text-decoration:none;display:inline-block}header nav a:hover,header nav a.current,header nav a[aria-current=page],header nav a[aria-current=true]{background:var(--bg);border-color:var(--accent);color:var(--accent);cursor:pointer}@media only screen and (width<=720px){header nav a{border:none;padding:0;line-height:1;text-decoration:underline}header nav a.current{background:0 0}}aside,details,pre,progress{background-color:var(--accent-bg);border:var(--border-width)solid var(--border);border-radius:var(--standard-border-radius);margin-bottom:1rem}aside{float:right;width:30%;margin-inline-start:15px;padding:0 15px;font-size:1rem}[dir=rtl] aside{float:left}@media only screen and (width<=720px){aside{float:none;width:100%;margin-inline-start:0}}article,fieldset,dialog{border:var(--border-width)solid var(--border);border-radius:var(--standard-border-radius);margin-bottom:1rem;padding:1rem}article h2:first-child,section h2:first-child,article h3:first-child,section h3:first-child{margin-top:1rem}section{border-top:var(--border-width)solid var(--border);border-bottom:var(--border-width)solid var(--border);margin:3rem 0;padding:2rem 1rem}section+section,section:first-child{border-top:0;padding-top:0}section+section{margin-top:0}section:last-child{border-bottom:0;padding-bottom:0}details{padding:.7rem 1rem}summary{cursor:pointer;word-break:break-all;margin:-.7rem -1rem;padding:.7rem 1rem;font-weight:700}details[open]>summary+*{margin-top:0}details[open]>summary{margin-bottom:.5rem}details[open]>:last-child{margin-bottom:0}table{border-collapse:collapse;margin:1.5rem 0}figure>table{width:max-content;margin:0}td,th{border:var(--border-width)solid var(--border);text-align:start;padding:.5rem}th{background-color:var(--accent-bg);font-weight:700}tr:nth-child(2n){background-color:var(--accent-bg)}table caption{margin-bottom:.5rem;font-weight:700}textarea,select,input,button,.button{font-size:inherit;border-radius:var(--standard-border-radius);box-shadow:none;max-width:100%;margin-bottom:.5rem;padding:.5em;font-family:inherit;display:inline-block}textarea,select,input{color:var(--text);background-color:var(--bg);border:var(--border-width)solid var(--border)}label{display:block}textarea:not([cols]){width:100%}select:not([multiple]){background-image:linear-gradient(45deg,transparent 49%,var(--text)51%),linear-gradient(135deg,var(--text)51%,transparent 49%);background-position:calc(100% - 15px),calc(100% - 10px);background-repeat:no-repeat;background-size:5px 5px,5px 5px;padding-inline-end:25px}[dir=rtl] select:not([multiple]){background-position:10px,15px}input[type=checkbox],input[type=radio]{vertical-align:middle;width:min-content;position:relative}input[type=checkbox]+label,input[type=radio]+label{display:inline-block}input[type=radio]{border-radius:100%}input[type=checkbox]:checked,input[type=radio]:checked{background-color:var(--accent)}input[type=checkbox]:checked:after{content:" ";border-right:solid var(--bg).08em;border-bottom:solid var(--bg).08em;background-color:#0000;border-radius:0;width:.2em;height:.4em;font-size:1.8em;position:absolute;top:.04em;left:.18em;transform:rotate(45deg)}input[type=radio]:checked:after{content:" ";background-color:var(--bg);border-radius:100%;width:.3em;height:.3em;font-size:1.8em;position:absolute;top:.125em;left:.125em}@media only screen and (width<=720px){textarea,select,input{width:100%}}input[type=color]{height:2.5rem;padding:.2rem}input[type=file]{border:0}hr{height:var(--border-width);background:var(--border);border:none;margin:1rem auto}mark{border-radius:var(--standard-border-radius);background-color:var(--marked);color:#000;padding:2px 5px}mark a{color:#0d47a1}img,video{border-radius:var(--standard-border-radius);max-width:100%;height:auto}figure{margin:0;display:block;overflow-x:auto}figure>img,figure>picture>img{margin-inline:auto;display:block}figcaption{text-align:center;color:var(--text-light);margin-block:1rem;font-size:.9rem;position:sticky;left:0}blockquote{border-inline-start:.35rem solid var(--accent);color:var(--text-light);margin-block:2rem;margin-inline:2rem 0;padding:.4rem .8rem;font-style:italic}cite{color:var(--text-light);font-size:.9rem;font-style:normal}dt{color:var(--text-light)}code,pre,pre span,kbd,samp{font-family:var(--mono-font);color:var(--code)}kbd{color:var(--preformatted);border:var(--border-width)solid var(--preformatted);border-bottom:3px solid var(--preformatted);border-radius:var(--standard-border-radius);padding:.1rem .4rem}pre{max-width:100%;color:var(--preformatted);padding:1rem 1.4rem;overflow:auto}pre code{color:var(--preformatted);background:0 0;margin:0;padding:0}progress{width:100%}progress:indeterminate{background-color:var(--accent-bg)}progress::-webkit-progress-bar{border-radius:var(--standard-border-radius);background-color:var(--accent-bg)}progress::-webkit-progress-value{border-radius:var(--standard-border-radius);background-color:var(--accent)}progress::-moz-progress-bar{border-radius:var(--standard-border-radius);background-color:var(--accent);transition-property:width;transition-duration:.3s}progress:indeterminate::-moz-progress-bar{background-color:var(--accent-bg)}dialog{background-color:var(--bg);max-width:40rem;margin:auto}dialog::backdrop{background-color:var(--bg);opacity:.8}@media only screen and (width<=720px){dialog{max-width:calc(100vw - 2rem)}}sup,sub{vertical-align:baseline;position:relative}sup{top:-.4em}sub{top:.3em}.notice{background:var(--accent-bg);border:var(--border-width)solid var(--border);border-radius:var(--standard-border-radius);margin:2rem 0;padding:1.5rem}div.notice p:first-of-type{margin-top:0}div.notice p:last-of-type{margin-bottom:0}@media print{@page{margin:1cm}body{display:block}body>header{background-color:unset}body>header nav,body>footer{display:none}article{border:none;padding:0}a[href^=http]:after{content:" <" attr(href)">"}abbr[title]:after{content:" (" attr(title)")"}a{text-decoration:none}p{widows:3;orphans:3}hr{border-top:var(--border-width)solid var(--border)}mark{border:var(--border-width)solid var(--border)}pre,table,figure,img,svg{break-inside:avoid}pre code{white-space:pre-wrap}}
-    </style>
-    <!-- ENDS HERE-->
-
-    <style>
-        ul.writing {
-            list-style-type: none;
-            margin: 0.55rem 0 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .writing-item {
-            margin: 0;
-            padding: 0;
-        }
-
-        .writing-row,
-        .writing-row:visited {
-            display: flex;
-            flex-direction: column;
-            gap: 0.28rem;
-            margin: 0 -0.95rem;
-            padding: 1.08rem 1rem;
-            /*border-bottom: 1px solid var(--gBr);*/
-            border-radius: 12px;
-            color: var(--gDes);
-            text-decoration: none;
-            transition: background-color .2s cubic-bezier(0, 0, .2, 1), transform .2s cubic-bezier(0, 0, .2, 1);
-        }
-
-        .writing-row:hover,
-        .writing-row:focus-visible {
-            background: var(--gBgAlt);
-            transform: translateY(-1px);
-        }
-
-        .writing-row:hover,
-        .writing-row:hover *,
-        .writing-row:focus-visible,
-        .writing-row:focus-visible * {
-            text-decoration: none;
-        }
-
-        .writing-row-title {
-            margin: 0;
-            color: var(--gDes);
-            font-size: 1.15rem;
-            line-height: 1.4;
-            font-weight: 600;
-            letter-spacing: -0.015rem;
-        }
-
-        .writing-row:focus-visible,
-        .writing-all-link:focus-visible {
-            outline: 2px solid var(--gDes);
-            outline-offset: 2px;
-            border-radius: 12px;
-        }
-
-        .writing-row-meta {
-            display: inline-flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.35rem;
-            color: var(--gTextAlt);
-            font-size: 0.85rem;
-        }
-
-        .writing-row-source::before {
-            content: "·";
-            margin-right: 0.35rem;
-            color: var(--gBr);
-        }
-
-        .writing-row-icon {
-            display: inline-flex;
-            align-items: center;
-            margin-left: 0.22rem;
-            font-size: 0.9rem;
-            color: var(--gTextAlt);
-            opacity: 0;
-            transform: translateX(-4px);
-            transition: opacity .2s ease, transform .2s ease;
-        }
-
-        .writing-row:hover .writing-row-icon,
-        .writing-row:focus-visible .writing-row-icon {
-            opacity: 1;
-            transform: translateX(0);
-        }
-
-        .writing-sync-note {
-            margin-top: 0.6rem;
-            font-size: 0.84rem;
-            color: #7a7267;
-        }
-
-        .writing-all {
-            margin-top: 0.85rem;
-        }
-
-        .writing-all-link,
-        .writing-all-link:visited {
-            display: inline-block;
-            color: #70685a;
-            text-decoration: none;
-            transition: color .2s ease;
-        }
-
-        .writing-all-link:hover {
-            color: #2d2d2d;
-            text-decoration: none;
-        }
-
-        body {
-            font-size: 1rem;
-            line-height: 1.5;
-            color: #2D2D2D;
-            letter-spacing: 0.02rem;
-        }
-
-        mark {
-            /* border-radius: 3px; */
-            background-color: #eceff5;
-            color: #304674;
-            padding: 2px 5px;
-            /* border-top: 1px solid #7799dd; */
-            font-size: 0.75rem;
-            line-height: 1;
-            white-space: nowrap;
-            /* border-bottom: 1px solid #7799dd; */
-        }
-
-        :root {
-            --gBg: #ffffff;
-            --gBr: #d2d2d7;
-            --gDes: #1d1d1f;
-            --JKqx2: #0066cc;
-            --gBgAlt: #f5f5f7;
-            --gTextAlt: #86868b;
-            --sans-font: "Google Sans Flex", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif !important;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --gBg: #000000;
-                --gBr: #424245;
-                --gDes: #f5f5f7;
-                --JKqx2: #2997ff;
-                --gBgAlt: #1d1d1f;
-                --gTextAlt: #86868b;
-            }
-        }
-
-        body {
-            background-color: var(--gBg) !important;
-            color: var(--gDes) !important;
-            font-family: var(--sans-font) !important;
-        }
-
-        header {
-            background-color: transparent !important;
-            border-bottom: 0 !important;
-            grid-column: 2 !important;
-            padding: 2rem 0 0 0 !important;
-            text-align: left !important;
-        }
-
-        .notice {
-            background-color: var(--gBg) !important;
-            border-top: 1px solid var(--gBr) !important;
-            border-left: 0;
-            border-right: 0;
-            border-radius: 0;
-            border-bottom: 1px solid var(--gBr);
-        }
-
-        a {
-            color: var(--JKqx2);
-            text-decoration: none;
-            -webkit-tap-highlight-color: rgba(0, 0, 0, .1)
-        }
-
-        a:visited {
-            color: #C2410C;
-        }
-
-        a:hover {
-            text-decoration: underline
-        }
-
-        a:hover h3 {
-            text-decoration: underline
-        }
-
-        a.a-no-hover-decoration:hover,
-        a.a-no-hover-decoration:hover h3 {
-            text-decoration: none
-        }
-
-
-        code {
-            color: var(--gDes);
-            font-family: var(--sans-font);
-        }
-
-        section {
-            border: 0;
-            margin: 0;
-            padding: 0.5rem 0;
-        }
-
-        header nav {
-            padding: 0.6rem 0 0 !important;
-            display: flex !important;
-            flex-wrap: wrap;
-            gap: 0.15rem;
-            justify-content: flex-start !important;
-        }
-
-        header nav a,
-        header nav a:visited {
-            border: none !important;
-            border-radius: 8px !important;
-            color: var(--gDes) !important;
-            opacity: 0.8 !important;
-            margin: 0 !important;
-            padding: 0 0.8rem !important;
-            min-height: 44px !important;
-            text-decoration: none !important;
-            display: inline-flex !important;
-            align-items: center !important;
-            justify-content: center !important;
-            background: transparent !important;
-            font-family: var(--sans-font) !important;
-            font-size: 15px !important;
-            font-weight: 500 !important;
-            letter-spacing: -0.01em !important;
-            transition: opacity 0.15s ease, background-color 0.15s ease !important;
-        }
-
-        header nav a:first-child {
-            margin-left: -0.7rem !important;
-        }
-
-        header nav a:hover {
-            opacity: 1 !important;
-            background-color: var(--gBgAlt) !important;
-            text-decoration: none !important;
-        }
-
-        header nav a:focus-visible {
-            outline: 2px solid var(--gDes);
-            outline-offset: 1px;
-        }
-
-        h2 {
-            margin-top: 0 !important;
-            font-size: 2rem !important;
-            margin-bottom: 0;
-        }
-
-        .site-identity {
-            position: relative;
-            display: block;
-            overflow: visible;
-        }
-
-        .site-name {
-            margin: 0;
-            color: var(--gDes);
-            font-family: var(--sans-font);
-            font-size: clamp(2rem, 11cqi, 4.5rem) !important;
-            font-weight: 600;
-            letter-spacing: -0.03em;
-            line-height: 0.95;
-        }
-
-        .site-identity > .site-status-wrap {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            margin-left: 0;
-            margin-top: 0.7rem;
-            max-width: min(28ch, calc(100vw - 6rem));
-        }
-
-        .site-status-wrap[hidden] {
-            display: none !important;
-        }
-
-        .site-status-bubble {
-            position: relative;
-            display: inline-block;
-            padding: 0.38rem 0.72rem;
-            border: 1px solid var(--gBr);
-            border-radius: 1.1rem;
-            background: var(--gBgAlt);
-            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
-            color: var(--gDes);
-            font-size: 0.82rem;
-            font-weight: 400;
-            letter-spacing: -0.005em;
-            line-height: 1.35;
-            font-family: var(--sans-font);
-            max-width: min(28ch, 50vw);
-            white-space: normal;
-            word-wrap: break-word;
-            overflow-wrap: anywhere;
-        }
-
-        .site-status-bubble::before {
-            content: "";
-            position: absolute;
-            left: 0.2rem;
-            bottom: -0.5rem;
-            width: 0.42rem;
-            height: 0.42rem;
-            border: 1px solid var(--gBr);
-            border-radius: 50%;
-            background: var(--gBgAlt);
-        }
-
-        .site-status-bubble::after {
-            content: "";
-            position: absolute;
-            left: -0.15rem;
-            bottom: -0.85rem;
-            width: 0.28rem;
-            height: 0.28rem;
-            border: 1px solid var(--gBr);
-            border-radius: 50%;
-            background: var(--gBgAlt);
-        }
-
-        .site-status-meta {
-            display: none;
-        }
-
-        .site-status-wrap.status-enter .site-status-bubble {
-            animation: statusBubbleIn 320ms cubic-bezier(0.2, 0.9, 0.2, 1);
-        }
-
-        .site-status-wrap.status-enter .site-status-meta {
-            animation: statusMetaIn 380ms ease-out;
-        }
-
-        @keyframes statusBubbleIn {
-            from {
-                opacity: 0;
-                transform: translateY(4px) scale(0.97);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0) scale(1);
-            }
-        }
-
-        @keyframes statusMetaIn {
-            from {
-                opacity: 0;
-                transform: translateY(2px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        @media only screen and (min-width: 1180px) {
-            .site-identity {
-                display: inline-block;
-            }
-
-            .site-name {
-                white-space: nowrap;
-            }
-
-            .site-identity > .site-status-wrap {
-                position: absolute;
-                top: 0.45rem;
-                left: calc(100% + 1.4rem);
-                margin-top: 0;
-                width: max-content;
-                max-width: min(36rem, calc(100vw - 5rem));
-            }
-        }
-
-        main {
-            padding-top: 0 !important;
-        }
-
-        section {
-            padding: 0 !important;
-        }
-
-        .heading {
-            border-bottom: 0;
-            margin: 2rem 0rem;
-            color: var(--gTextAlt);
-            font-size: 0.75rem !important;
-            font-weight: 600;
-            letter-spacing: 0.01em;
-            line-height: 1;
-            text-transform: uppercase;
-        }
-
-        .subheading {
-            margin-top: 0.5rem !important;
-            font-optical-sizing: auto;
-            text-rendering: optimizeLegibility;
-            font-weight: 400;
-        }
-
-        .mainBodyText {
-            margin-top: 0.5rem !important;
-            font-optical-sizing: auto;
-            text-rendering: optimizeLegibility;
-            font-weight: normal;
-            font-size: 1rem;
-            line-height: 1.5;
-            font-weight: 400;
-        }
-
-        .accessibility-a {
-            text-decoration-style: dashed;
-            text-decoration-line: underline;
-        }
-
-        .writing-skeleton-item {
-            margin: 0;
-            border-bottom: 0.5px solid #e6e1d7;
-            padding: 1.05rem 0.05rem;
-        }
-
-        .writing-skeleton-line {
-            height: 10px;
-            border-radius: 5px;
-            background: linear-gradient(90deg, #ece8df 25%, #f5f2ec 50%, #ece8df 75%);
-            background-size: 220% 100%;
-            animation: writingSkeletonShimmer 1.1s linear infinite;
-            margin-bottom: 0.44rem;
-        }
-
-        .writing-skeleton-line.short {
-            width: 74%;
-        }
-
-        .writing-skeleton-line.meta {
-            width: 42%;
-            margin-top: 0.3rem;
-            margin-bottom: 0;
-        }
-
-        @keyframes writingSkeletonShimmer {
-            0% {
-                background-position: 100% 50%;
-            }
-            100% {
-                background-position: 0 50%;
-            }
-        }
-
-        /* Footer */
-        body > footer {
-            border-top: 1px solid var(--gBr);
-            text-align: left !important;
-            margin-top: 3.5rem;
-            padding: 1.5rem 0 2rem !important;
-            font-size: 0.875rem !important;
-            color: inherit !important;
-        }
-
-        .footer-nav {
-            display: flex;
-            flex-direction: row;
-            flex-wrap: wrap;
-            gap: 0.15rem;
-        }
-
-        .footer-nav a,
-        .footer-nav a:visited {
-            font-family: var(--sans-font);
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--gTextAlt);
-            text-decoration: none;
-            letter-spacing: -0.01em;
-            padding: 0 0.8rem;
-            min-height: 44px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            transition: color 0.15s ease, background-color 0.15s ease;
-        }
-
-        .footer-nav a:first-child {
-            margin-left: -0.6rem;
-        }
-
-        .footer-nav a:hover {
-            color: var(--gDes);
-            background-color: var(--gBgAlt);
-            text-decoration: none !important;
-        }
-
-        .footer-nav a:focus-visible {
-            outline: 2px solid var(--gDes);
-            outline-offset: 1px;
-        }
-
-        @media only screen and (width<=720px) {
-            .site-identity {
-                display: block;
-            }
-
-            .site-name {
-                font-size: clamp(2rem, 14vw, 3.2rem) !important;
-            }
-
-            .site-identity > .site-status-wrap {
-                margin-left: 0;
-                margin-top: 0.5rem;
-            }
-
-            .site-status-bubble {
-                max-width: calc(100vw - 6rem);
-                font-size: 0.82rem;
-                padding: 0.38rem 0.72rem;
-            }
-
-            .site-status-bubble::before {
-                top: -0.5rem;
-                bottom: auto;
-            }
-
-            .site-status-bubble::after {
-                top: -0.85rem;
-                bottom: auto;
-            }
-
-            .writing-row,
-            .writing-row:visited {
-                margin: 0 -0.2rem;
-                padding: 0.92rem 0.35rem;
-                gap: 0.24rem;
-            }
-
-            .writing-row-title {
-                font-size: 1rem;
-            }
-
-            .writing-row-meta {
-                font-size: 0.78rem;
-            }
-
-            .writing-all {
-                margin-top: 0.6rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'sha256-Bg9s3UBDKQ6Vqu0EHldK5/K3Ou0Ysrg9auBR53tiK00='; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Bala Menon</title>
+  <meta name="title" content="Bala Menon">
+  <meta name="description" content="Founder of Ondevice, building local-first adaptive AI. Previously CreditMate, Aknamed, and Kawa Space.">
+  <meta name="author" content="Bala Menon">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="canonical" href="https://balamenon.com/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="preload" href="/assets/fonts/SaySans.woff2" as="font" type="font/woff2" crossorigin>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://balamenon.com/">
+  <meta property="og:title" content="Bala Menon">
+  <meta property="og:description" content="Founder of Ondevice, building local-first adaptive AI. Previously CreditMate, Aknamed, and Kawa Space.">
+  <meta property="og:site_name" content="Bala Menon">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://balamenon.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Bala Menon — Founder, Ondevice (balamenon.com)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://balamenon.com/">
+  <meta name="twitter:title" content="Bala Menon">
+  <meta name="twitter:description" content="Founder of Ondevice, building local-first adaptive AI. Previously CreditMate, Aknamed, and Kawa Space.">
+  <meta name="twitter:image" content="https://balamenon.com/og-image.png">
+  <meta name="twitter:image:alt" content="Bala Menon — Founder, Ondevice (balamenon.com)">
+  <meta name="twitter:site" content="@balamuralimenon">
+  <meta name="twitter:creator" content="@balamuralimenon">
+
+  <style>
+    @font-face {
+      font-family: "Say Sans";
+      src: url("/assets/fonts/SaySans.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      font-family: "Say Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-variation-settings: "HELP" 100;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #000;
+      background: #fff;
+      max-width: 650px;
+      margin: 50px auto;
+      padding: 0 14px;
+    }
+    #maincontent { max-width: 42em; margin-top: 70px; }
+    h1 { font-size: 1.5rem; font-weight: 400; line-height: 1.65; margin: 0 0 1rem; }
+    h2 { font-size: 1rem; font-weight: 400; line-height: 1.8; margin: 1.35rem 0 0.35rem; }
+    ul { margin: 0.35rem 0 1rem; padding-left: 1.5rem; }
+    li ul { margin: 0.25rem 0 0.4rem; }
+    a { color: #0000EE; text-decoration: underline; }
+    a:visited { color: #551A8B; }
+    footer { margin-top: 2.5rem; font-size: 0.875rem; color: #555; }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://balamenon.com/#website","url":"https://balamenon.com/","name":"Bala Menon","description":"Personal website of Bala Menon — builder, product person, and founder of Ondevice.","publisher":{"@id":"https://balamenon.com/#person"},"inLanguage":"en-US"},{"@type":"ProfilePage","@id":"https://balamenon.com/#profilepage","url":"https://balamenon.com/","name":"Bala Menon","dateModified":"2026-12-25","mainEntity":{"@id":"https://balamenon.com/#person"},"isPartOf":{"@id":"https://balamenon.com/#website"}},{"@type":"Person","@id":"https://balamenon.com/#person","name":"Bala Menon","url":"https://balamenon.com/","image":"https://balamenon.com/og-image.png","email":"mailto:bala@ondevice.xyz","jobTitle":"Founder","description":"Founder of Ondevice, building local-first adaptive AI. Previously CreditMate, Aknamed, and Kawa Space.","worksFor":{"@id":"https://balamenon.com/#ondevice"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Newcastle University","sameAs":"https://www.ncl.ac.uk/"},"knowsAbout":["Local-First AI","Edge AI","Adaptive Intelligence","Distributed Systems","Product Architecture","Earth Observation Satellites","Healthcare Supply Chain Software","Fintech Lending Systems"],"sameAs":["https://x.com/balamuralimenon","https://github.com/balamenon","https://ondeviceguy.substack.com","https://balamenon.substack.com","https://medium.com/@balamenon"]},{"@type":"Organization","@id":"https://balamenon.com/#ondevice","name":"Ondevice","url":"https://ondevice.xyz","founder":{"@id":"https://balamenon.com/#person"},"description":"Engineering a runtime for adaptive intelligence and sovereign, local-first AI that evolves with the user."}]}</script>
 </head>
-
 <body>
-    <header>
-        <div class="site-identity">
-            <h2 class="site-name">Balamurali Menon</h2>
-            <div class="site-status-wrap" data-site-status-container hidden>
-                <span class="site-status-bubble" data-site-status></span>
-                <p class="site-status-meta" data-site-status-updated></p>
-            </div>
-        </div>
-        <nav>
-            <a href="/">Home</a>
-            <a href="/about.html">About</a>
-            <a href="/notes.html">Notes</a>
-            <a href="https://x.com/balamuralimenon">Follow on X</a>
-        </nav>
-    </header>
-    <main>
-       
-        <section>
-            <h4 class="heading">Writing</h4>
-            <ul class="writing" id="writing-list">
-                <li>
-                    <div class="writing-skeleton-item">
-                        <div class="writing-skeleton-line"></div>
-                        <div class="writing-skeleton-line short"></div>
-                        <div class="writing-skeleton-line meta"></div>
-                    </div>
-                </li>
-            </ul>
-        </section>
-    </main>
-    <footer>
-        <nav class="footer-nav" aria-label="Footer navigation">
-            <a href="mailto:bala@ondevice.xyz">Email</a>
-            <a href="https://x.com/balamuralimenon" target="_blank" rel="noopener noreferrer">X</a>
-            <a href="https://ondeviceguy.substack.com" target="_blank" rel="noopener noreferrer">Substack</a>
-            <a href="https://balamenon.com/about.html" target="_blank" rel="noopener noreferrer">About</a>
-        </nav>
-    </footer>
-    <script src="/status.js?v5"></script>
-</body>
+  <main id="maincontent">
+    <h1>Bala Menon</h1>
+    <p>I am a builder, product person, and small-time drum player. Right now I am building sovereign, local-first AI at <a href="https://ondevice.xyz">Ondevice</a>.</p>
 
+    <h2>Some things about me:</h2>
+    <ul>
+      <li>I taught myself HTML at twelve on dial-up, cloning Yahoo's homepage in Microsoft FrontPage and realizing you did not need permission to build things for the web.</li>
+      <li>I studied Computer Systems Engineering (BEng Hons) at Newcastle University (2005&ndash;2008) while working in store operations at Marks &amp; Spencer in the UK.</li>
+      <li>After university, I joined Livemobs (2008&ndash;2009) as a partner, working on an embeddable service-routing chat interface for partner sites.</li>
+      <li>I founded Hash.me (2009&ndash;2011), backed by the UKTI Global Entrepreneur Programme, building a presence-led message routing platform across email, SMS, and Twitter (patent WO2011051963A2).</li>
+      <li>From 2011 to 2012, I did independent product consulting for Sony Pictures Television (helping create and automate PIX Movie Club across production and digital distribution), SAP, and The Indian Express.</li>
+      <li>I founded Ducktile Labs (2012&ndash;2015) to build an embeddable content personalization platform for publishers across the web, mobile apps, and touch kiosks.</li>
+      <li>In 2016, I headed product and strategy at Venture Foundry, taking <a href="https://creditmate.in">CreditMate</a> from an early concept to a live used-two-wheeler lending platform (later acquired by Paytm).</li>
+      <li>As part of the core team and a director at <a href="https://aknamed.com">Aknamed</a> (Akna Medical), I helped design and ship hospital procurement software alongside the on-premise Vector Box log-sync device (later acquired by API Holdings / PharmEasy).</li>
+      <li>I co-founded <a href="https://kawa.space">Kawa Space</a>, working on product and system architecture for modular, software-defined earth-observation satellites.</li>
+      <li>Now I am building <a href="https://ondevice.xyz">Ondevice</a>, engineering a runtime for adaptive intelligence and sovereign, local-first AI that evolves with the user rather than sitting frozen in static training loops.</li>
+    </ul>
+
+    <h2>Some things I believe:</h2>
+    <ul>
+      <li>Centralization in computing is always temporary.
+        <ul>
+          <li>Cloud inference runs into physics (latency, offline reality) and unit economics sooner than people expect.</li>
+          <li>Intelligence works better when it stays near your own context on hardware you own, rather than streaming your life into someone else's servers.</li>
+        </ul>
+      </li>
+      <li>People shouldn't have to act as the API between silos.
+        <ul>
+          <li>The web was built for documents, and much of the agentic web is being built for platforms, leaving people to manually copy context between disconnected apps.</li>
+          <li>Software should organize around explicit user intent and local memory instead of renting back your own history on a meter.</li>
+        </ul>
+      </li>
+      <li>The real product of AI is agency, not intelligence.
+        <ul>
+          <li>Raw intelligence is becoming a utility, and subscriptions struggle when incumbents can bundle answers for free.</li>
+          <li>Durable systems will rely on helpful, contextually legitimate discovery, confirmed real-world actions, and headless agent APIs&mdash;and fixing discovery means aligning those incentives rather than cloning old feeds.</li>
+        </ul>
+      </li>
+      <li>Costly human risk is the last credible signal left.
+        <ul>
+          <li>A soul.md prompt is a costume, not a soul, because a model has nothing to lose.</li>
+          <li>As synthetic polish gets cheap, vulnerability, owning your mistakes, and skin in the game matter far more than borrowed credibility.</li>
+        </ul>
+      </li>
+      <li>Insights fade unless you turn them into reusable plumbing.
+        <ul>
+          <li>An insight helps once; turning a hard-won lesson into infrastructure, working software, or clear frameworks helps repeatedly.</li>
+          <li>Most bottlenecks in healthcare, logistics, and discovery are unglamorous plumbing problems disguised as intelligence problems.</li>
+        </ul>
+      </li>
+      <li>Constraints force cleaner design.
+        <ul>
+          <li>Trying to get the same outcome with strictly less input strips away everything non-essential.</li>
+          <li>Going from zero to one is painting&mdash;adding what does not exist yet&mdash;while going from one to a hundred is sculpting, cutting away everything that gets in the way.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>Writing &amp; links:</h2>
+    <ul>
+      <li><a href="/insights.html">Unique insights from my Substack, Drive notes, and X</a>.</li>
+      <li>Essays and notes on <a href="https://ondeviceguy.substack.com">Substack</a>, with earlier writing from 2023 on <a href="https://balamenon.substack.com">balamenon.substack.com</a> and <a href="https://medium.com/@balamenon">Medium</a>.</li>
+      <li>Short-form writing on X (<a href="https://x.com/balamuralimenon">@balamuralimenon</a>) and public notes and code on <a href="https://github.com/balamenon">GitHub</a>.</li>
+      <li>You can reach me by email at <a href="mailto:bala@ondevice.xyz">bala@ondevice.xyz</a>.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>0 trackers &middot; 0 cookies &middot; runs static &amp; local &middot; <a href="/llms.txt">llms.txt</a></p>
+    <p>Font: <a href="https://adam.am/saysans/">Say Sans</a> by Adam Miribyan (<a href="/assets/fonts/OFL.txt">OFL</a>)</p>
+  </footer>
+</body>
 </html>

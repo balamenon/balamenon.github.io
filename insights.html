@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insights — Bala Menon</title>
+  <meta name="title" content="Insights — Bala Menon">
+  <meta name="description" content="Essays and notes by Bala Menon on local-first AI, edge computing, AI economics, and software systems.">
+  <meta name="author" content="Bala Menon">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'sha256-x3+gZw3gdh2hkvO1ncEEee4HK5l8lIXTMM88Z7XtjhQ='; base-uri 'self'; form-action 'none'">
+
+  <link rel="canonical" href="https://balamenon.com/insights.html">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt">
+  <link rel="preload" href="/assets/fonts/SaySans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://balamenon.com/insights.html">
+  <meta property="og:title" content="Insights — Bala Menon">
+  <meta property="og:description" content="Essays and notes by Bala Menon on local-first AI, edge computing, AI economics, and software systems.">
+  <meta property="og:site_name" content="Bala Menon">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://balamenon.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Bala Menon — Founder, Ondevice (balamenon.com)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://balamenon.com/insights.html">
+  <meta name="twitter:title" content="Insights — Bala Menon">
+  <meta name="twitter:description" content="Essays and notes by Bala Menon on local-first AI, edge computing, AI economics, and software systems.">
+  <meta name="twitter:image" content="https://balamenon.com/og-image.png">
+  <meta name="twitter:image:alt" content="Bala Menon — Founder, Ondevice (balamenon.com)">
+  <meta name="twitter:site" content="@balamuralimenon">
+  <meta name="twitter:creator" content="@balamuralimenon">
+
+  <style>
+    @font-face {
+      font-family: "Say Sans";
+      src: url("/assets/fonts/SaySans.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    body {
+      font-family: "Say Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-variation-settings: "HELP" 100;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #000;
+      background: #fff;
+      max-width: 650px;
+      margin: 50px auto;
+      padding: 0 14px;
+    }
+    #maincontent {
+      max-width: 42em;
+      margin-top: 70px;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      line-height: 1.65;
+      margin: 0 0 1rem;
+    }
+    h2 {
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.8;
+      margin: 1.35rem 0 0.35rem;
+    }
+    ul {
+      margin: 0.35rem 0 1rem;
+      padding-left: 1.5rem;
+    }
+    li ul {
+      margin: 0.25rem 0 0.4rem;
+    }
+    a {
+      color: #0000EE;
+      text-decoration: underline;
+    }
+    a:visited {
+      color: #551A8B;
+    }
+    footer {
+      margin-top: 2.5rem;
+      font-size: 0.875rem;
+      color: #555;
+    }
+  </style>
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://balamenon.com/insights.html#webpage",
+      "url": "https://balamenon.com/insights.html",
+      "name": "Insights — Bala Menon",
+      "description": "Essays and notes by Bala Menon on local-first AI, edge computing, AI economics, and software systems.",
+      "dateModified": "2026-12-25",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://balamenon.com/#website"
+      },
+      "about": {
+        "@id": "https://balamenon.com/#person"
+      },
+      "author": {
+        "@id": "https://balamenon.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://balamenon.com/insights.html#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://balamenon.com/insights.html#itemlist",
+      "name": "Essays and Articles by Bala Menon",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "numberOfItems": 24,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Article",
+            "headline": "We broke discovery (and the web)",
+            "name": "We broke discovery (and the web)",
+            "url": "https://x.com/balamuralimenon/status/2076565581478957492",
+            "datePublished": "2026-07-13",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Article",
+            "headline": "The Software Engineer's New Reality",
+            "name": "The Software Engineer's New Reality",
+            "url": "https://ondeviceguy.substack.com/p/the-software-engineers-new-reality",
+            "datePublished": "2026-04-05",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Article",
+            "headline": "Manufactured Credibility",
+            "name": "Manufactured Credibility",
+            "url": "https://ondeviceguy.substack.com/p/manufactured-credibility",
+            "datePublished": "2026-03-24",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Article",
+            "headline": "Your best stories should not already be behind you",
+            "name": "Your best stories should not already be behind you",
+            "url": "https://ondeviceguy.substack.com/p/your-best-stories-should-not-already",
+            "datePublished": "2026-03-20",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Article",
+            "headline": "The relevance trap",
+            "name": "The relevance trap",
+            "url": "https://ondeviceguy.substack.com/p/the-relevance-trap",
+            "datePublished": "2026-02-24",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Article",
+            "headline": "Access is not enough",
+            "name": "Access is not enough",
+            "url": "https://ondeviceguy.substack.com/p/access-is-not-enough",
+            "datePublished": "2026-02-23",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Article",
+            "headline": "AI can fake a soul, but it can never fake having something to lose",
+            "name": "AI can fake a soul, but it can never fake having something to lose",
+            "url": "https://x.com/balamuralimenon/status/2025274745017827562",
+            "datePublished": "2026-02-21",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Article",
+            "headline": "Fleeting thoughts on authenticity",
+            "name": "Fleeting thoughts on authenticity",
+            "url": "https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21",
+            "datePublished": "2026-02-21",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Article",
+            "headline": "The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents",
+            "name": "The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents",
+            "url": "https://x.com/balamuralimenon/status/2010978753586086129",
+            "datePublished": "2026-01-13",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Article",
+            "headline": "India needs its own demand generation engine",
+            "name": "India needs its own demand generation engine",
+            "url": "https://x.com/balamuralimenon/status/2010974330877067401",
+            "datePublished": "2026-01-13",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "Article",
+            "headline": "India needs its own demand generation engine",
+            "name": "India needs its own demand generation engine",
+            "url": "https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation",
+            "datePublished": "2025-12-28",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Article",
+            "headline": "When The Internet Stops Being Free",
+            "name": "When The Internet Stops Being Free",
+            "url": "https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free",
+            "datePublished": "2025-12-03",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Article",
+            "headline": "What the hell is an AI business model when we're all just tired of subscriptions?",
+            "name": "What the hell is an AI business model when we're all just tired of subscriptions?",
+            "url": "https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model",
+            "datePublished": "2025-12-03",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "Article",
+            "headline": "Forget AI. Healthcare's real problem is way simpler",
+            "name": "Forget AI. Healthcare's real problem is way simpler",
+            "url": "https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem",
+            "datePublished": "2025-12-03",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "Article",
+            "headline": "The hidden cost of always choosing the cheapest option",
+            "name": "The hidden cost of always choosing the cheapest option",
+            "url": "https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing",
+            "datePublished": "2025-11-12",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "Article",
+            "headline": "The Internet of Intelligence: A Thesis and Playbook for Edge AI",
+            "name": "The Internet of Intelligence: A Thesis and Playbook for Edge AI",
+            "url": "https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis",
+            "datePublished": "2025-11-03",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "Article",
+            "headline": "The Republic's Guardrail",
+            "name": "The Republic's Guardrail",
+            "url": "https://ondeviceguy.substack.com/p/the-republics-guardrail",
+            "datePublished": "2025-11-02",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "Article",
+            "headline": "The AI Monetization Blueprint (the only one that works)",
+            "name": "The AI Monetization Blueprint (the only one that works)",
+            "url": "https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the",
+            "datePublished": "2025-11-01",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "Article",
+            "headline": "The Permission No One Gave Me",
+            "name": "The Permission No One Gave Me",
+            "url": "https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and",
+            "datePublished": "2025-11-01",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "Article",
+            "headline": "A Promise to the Braver You",
+            "name": "A Promise to the Braver You",
+            "url": "https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you",
+            "datePublished": "2025-10-31",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "Article",
+            "headline": "Fiverr: the next assembly line for AI built products",
+            "name": "Fiverr: the next assembly line for AI built products",
+            "url": "https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for",
+            "datePublished": "2025-09-16",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "SocialMediaPosting",
+            "headline": "AI won't make money selling itself, it'll make money selling you",
+            "name": "AI won't make money selling itself, it'll make money selling you",
+            "url": "https://x.com/balamuralimenon/status/1964101073255403618",
+            "datePublished": "2025-09-06",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "Article",
+            "headline": "AI won't make money selling itself, it'll make money selling you",
+            "name": "AI won't make money selling itself, it'll make money selling you",
+            "url": "https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself",
+            "datePublished": "2025-09-05",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@type": "Article",
+            "headline": "How to think about building the next Google",
+            "name": "How to think about building the next Google",
+            "url": "https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b",
+            "datePublished": "2023-03-07",
+            "author": { "@id": "https://balamenon.com/#person" }
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+  <main id="maincontent">
+    <p><a href="/">← Bala Menon</a></p>
+    <h1>Insights</h1>
+    <p>I write mainly to clarify my own thinking and turn recurring observations into reusable frameworks. This page distills the ideas that show up most often across my <a href="https://ondeviceguy.substack.com">Substack</a> (plus earlier 2023 essays on <a href="https://balamenon.substack.com">balamenon.substack.com</a>), personal working notes, and <a href="https://x.com/balamuralimenon">X</a>.</p>
+
+    <section aria-labelledby="substack-heading">
+      <h2 id="substack-heading">From Substack (ondeviceguy.substack.com &amp; balamenon.substack.com)</h2>
+      <ul>
+        <li>
+          <strong>AI is being rented, not democratized — shifting leverage to tool ownership and judgment.</strong>
+          <ul>
+            <li>Where search gave everyone a free library and education charged once, &ldquo;AI follows you home&rdquo; with metered token bills that scale directly with ambition (<a href="https://ondeviceguy.substack.com/p/access-is-not-enough">Access is not enough</a>).</li>
+            <li>Because enterprise procurement lags fast-moving tools, serious engineers buy their own AI toolkits out of pocket like carpenters, creating tax asymmetries for salaried staff as value shifts from syntax to judgment (<a href="https://ondeviceguy.substack.com/p/the-software-engineers-new-reality">The Software Engineer&rsquo;s New Reality</a>).</li>
+            <li>Even with coding agents, durable software needs human-in-the-loop assembly lines for specs, architecture, debugging &ldquo;vibe-coded slop,&rdquo; and DevOps (<a href="https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for">Fiverr: the next assembly line for AI built products</a>).</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Centralization in computing is always temporary.</strong>
+          <ul>
+            <li>Cloud-only AI hits walls on latency physics (42ms autonomous loops vs. 200&ndash;300ms cloud round-trips), unit economics ($6M/month inference burn at 10M daily users), offline reality, privacy, and local context — pulling intelligence onto user devices via quantization, pruning, distillation, NPU acceleration, TinyML, federated learning, differential privacy, and multi-device &ldquo;Swarm Intelligence&rdquo; (<a href="https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis">The Internet of Intelligence: A Thesis and Playbook for Edge AI</a>).</li>
+            <li>This builds directly on earlier 2023 essays at <a href="https://balamenon.substack.com">balamenon.substack.com</a> (<em>The Peer-to-Peer Economy</em> and <em>Technology as a co-pilot to your decision-making</em>).</li>
+            <li>The ad-supported web makes users tenants (&ldquo;a place that inhabits us&rdquo;); local personal data vaults with selective, revocable permissions reduce platforms to interchangeable utilities and make privacy default (<a href="https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free">When The Internet Stops Being Free</a>).</li>
+          </ul>
+        </li>
+        <li>
+          <strong>The product of AI isn&rsquo;t intelligence — it&rsquo;s agency, monetized through invisible plumbing.</strong>
+          <ul>
+            <li>You cannot compete with free OS-bundled AI, and selling chatbot subscriptions is &ldquo;selling tickets to watch a rocket launch&rdquo; (<a href="https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself">AI won&rsquo;t make money selling itself, it&rsquo;ll make money selling you</a>; <a href="https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model">What the hell is an AI business model when we&rsquo;re all just tired of subscriptions?</a>).</li>
+            <li>Durable value flows to an Action Economy flywheel: native helpful ads, confirmed outcome-based Actions (measured by Successful Actions Completed), and headless B2B agent-fulfillment APIs paired with privacy-minimizing proxies and on-device federated learning — &ldquo;Monetize the action, not the answer. Become the invisible plumbing&rdquo; (<a href="https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the">The AI Monetization Blueprint (the only one that works)</a>).</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Hard plumbing and local constraints beat model hype.</strong>
+          <ul>
+            <li>Digital health stalls on longitudinal sensor cost, siloed wearable apps, and unstandardized metrics like HRV rather than smarter models; solving health data plumbing under Indian price sensitivity and spotty connectivity cracks it globally (<a href="https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem">Forget AI. Healthcare&rsquo;s real problem is way simpler</a>).</li>
+            <li>Indian global consumer brands remain stuck renting fragmented attention on Google and Meta tollbooths until India builds five diaspora-owned demand layers: discovery graphs, creator tooling, community platforms, shared cross-border behavior data, and reputation loops (<a href="https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation">India needs its own demand generation engine</a>).</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Earned competence, costly human risk, and building without permission.</strong>
+          <ul>
+            <li>Social proximity creates borrowed legitimacy that misallocates capital and trust; genuine competence shows up under concrete reps, technical detail, and reality feedback (<a href="https://ondeviceguy.substack.com/p/manufactured-credibility">Manufactured Credibility</a>), while status-chasing circles mistake insular performance for lasting work (<a href="https://ondeviceguy.substack.com/p/the-relevance-trap">The relevance trap</a>).</li>
+            <li>Authenticity is self-risk — closing the gap between private self and public performance at personal cost — which makes an LLM or <code>soul.md</code> prompt &ldquo;a costume not a soul&rdquo; because it has nothing to lose (<a href="https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21">Fleeting thoughts on authenticity</a>).</li>
+            <li>Teaching yourself HTML at 12 on rationed dial-up (<a href="https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and">The Permission No One Gave Me</a>), keeping faith in small daily redemptions (<a href="https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you">A Promise to the Braver You</a>), and choosing inconvenient first-time experiences over safe nostalgia — &ldquo;The archive is not the life&rdquo; (<a href="https://ondeviceguy.substack.com/p/your-best-stories-should-not-already">Your best stories should not already be behind you</a>) — all come back to acting without waiting for permission.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Structural guardrails compound over short-term optimization.</strong>
+          <ul>
+            <li>Early scarcity encodes a permanent &ldquo;can I afford this&rdquo; survival reflex that breeds value blindness and regret; evaluating outcomes and cost-per-use before price breaks the loop (<a href="https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing">The hidden cost of always choosing the cheapest option</a>).</li>
+            <li>Algorithmic outrage erodes republics when unchecked majoritarian passion overwhelms independent courts and constitutional morality, calling for simulation-based civics, local engagement, &ldquo;slow politics,&rdquo; and civic friendship (<a href="https://ondeviceguy.substack.com/p/the-republics-guardrail">The Republic&rsquo;s Guardrail</a>).</li>
+            <li>Generational companies evolve across three stages: Efficiency Driver &rarr; Essential Service &rarr; Augmentative System (<a href="https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b">How to think about building the next Google</a>).</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="drive-heading">
+      <h2 id="drive-heading">From Google Drive Notes</h2>
+      <ul>
+        <li><strong>You are the API between silos</strong> (<em>Ondevice_OnePager_Final</em>): People manually glue disconnected apps together every day — copying tracking numbers, re-entering preferences, reconciling calendars. &ldquo;The internet makes you do the work of integration. You are the API between silos... The internet was built for documents. The agentic web is being built for platforms. Ondevice is built for you.&rdquo;</li>
+        <li><strong>IQ vs. Instinct — separating commoditized reasoning from sovereign context</strong> (<em>Ondevice_OnePager_Final</em>): Decouples commoditized reasoning weights (intellect) from a user-owned personal context graph and behavioral alignment, moving from sending data to distant models toward bringing models and alignment to the user&rsquo;s data so AI works <em>with</em> you rather than merely <em>for</em> you.</li>
+        <li><strong>No message without contextual legitimacy</strong> (<em>Reworking Advertising</em>): Replaces third-party behavioral tracking and indiscriminate push alerts with explicit user-held intent and contextual verification.</li>
+        <li>
+          <strong>Foundational product axioms</strong> (<em>Frameworks v0.1</em>):
+          <ul>
+            <li><em>0-to-1 is painting, 1-to-100 is sculpting:</em> Early creation is addition and synthesis; scaling is disciplined subtraction and focus.</li>
+            <li><em>Laziness as innovation:</em> &ldquo;Desiring the same output but expending strictly less input&rdquo; — imposing resource constraints around a fixed goal forces cleaner architecture.</li>
+            <li><em>Atomic value swaps &amp; business-model&ndash;product fit:</em> Sustainable products clear both monetary and non-monetary swaps on every interaction.</li>
+            <li><em>Minimum viable bitrate &amp; pendulums:</em> Every new medium starts in the lowest-bitrate, lossiest format (text) and climbs in fidelity with bandwidth, while computing swings cyclically between centralization and decentralization.</li>
+          </ul>
+        </li>
+        <li><strong>Context is local, subjective, and tacit</strong> (<em>Context in AI</em>): Models <code>Context = (Language, Facts, Reasoning Rules)</code> using Nonaka&rsquo;s knowledge theory and Ashby&rsquo;s Law of Requisite Variety to argue static prompt stuffing cannot replace long-term, experience-grounded tacit memory.</li>
+        <li><strong>Builder-first Venture Foundry &amp; systematizing insights for reuse</strong> (<em>Venture Foundry</em>; <em>Systematize Your Insights For Reuse</em>): Venture models should move past passive &ldquo;capital and counsel&rdquo; to build thesis-validating assets around experiments rather than credentials (&ldquo;shifts the fund&rsquo;s role from a picker to a builder&rdquo;), and fleeting realizations only compound when turned into reusable infrastructure: &ldquo;An insight helps you once. A system helps you (and others) repeatedly, forever.&rdquo;</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="x-heading">
+      <h2 id="x-heading">From X (@balamuralimenon)</h2>
+      <ul>
+        <li><strong>We broke discovery (and the web)</strong> (<a href="https://x.com/balamuralimenon/status/2076565581478957492">X Article, Jul 13, 2026</a>): Clickbait and feed algorithms killed serendipitous self-publishing because ad-supported newsfeeds penalize outbound links. Fixing discovery requires aligning monetization and incentive engines rather than building clones like Mastodon or PeerTube — with an open offer of time, capital, and expertise to builders creating successors to Alphabet and Meta discovery monetization.</li>
+        <li><strong>AI can fake a soul, but it can never fake having something to lose</strong> (<a href="https://x.com/balamuralimenon/status/2025274745017827562">X Article, Feb 21, 2026</a>): Authenticity is self-risk — closing the gap between private self and public performance at personal cost. A <code>soul.md</code> prompt is a costume, not a soul, because an LLM has nothing to lose, leaving costly human signals (vulnerability, retractions, skin in the game) as the last credible currency.</li>
+        <li><strong>The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents</strong> (<a href="https://x.com/balamuralimenon/status/2010978753586086129">X Article, Jan 13, 2026</a>): Sparked by booking a Lisbon trip across a dozen tabs (&ldquo;I was the human API&rdquo;), argues the true product of AI is agency rather than intelligence, mapping the three-pillar Action Economy flywheel of helpful native Ads, confirmed transactional Actions, and headless Agent-driven B2B APIs.</li>
+        <li><strong>India needs its own demand generation engine</strong> (<a href="https://x.com/balamuralimenon/status/2010974330877067401">X Article, Jan 13, 2026</a>): Maps five infrastructure layers for cross-border Indian diaspora demand — a diaspora interest graph, creator tooling, owned community platforms, aggregated anonymized behavior data, and referral/reputation systems — so Indian brands stop renting fragmented attention on Google and Meta tollbooths.</li>
+        <li><strong>AI won&rsquo;t make money selling itself, it&rsquo;ll make money selling you</strong> (<a href="https://x.com/balamuralimenon/status/1964101073255403618">X Post, Sep 6, 2025</a>): Competing with free search- or OS-bundled AI is a losing game; agentic search extends pure search into native ads, action-based affiliate commissions, and agent-only B2B fulfillment APIs.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="archive-heading">
+      <h2 id="archive-heading">Archive &amp; Links</h2>
+      <ul>
+        <li><time datetime="2026-07-13">2026-07-13</time> &mdash; <a href="https://x.com/balamuralimenon/status/2076565581478957492">We broke discovery (and the web)</a> (X Article)</li>
+        <li><time datetime="2026-04-05">2026-04-05</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-software-engineers-new-reality">The Software Engineer&rsquo;s New Reality</a> (Substack)</li>
+        <li><time datetime="2026-03-24">2026-03-24</time> &mdash; <a href="https://ondeviceguy.substack.com/p/manufactured-credibility">Manufactured Credibility</a> (Substack)</li>
+        <li><time datetime="2026-03-20">2026-03-20</time> &mdash; <a href="https://ondeviceguy.substack.com/p/your-best-stories-should-not-already">Your best stories should not already be behind you</a> (Substack)</li>
+        <li><time datetime="2026-02-24">2026-02-24</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-relevance-trap">The relevance trap</a> (Substack)</li>
+        <li><time datetime="2026-02-23">2026-02-23</time> &mdash; <a href="https://ondeviceguy.substack.com/p/access-is-not-enough">Access is not enough</a> (Substack)</li>
+        <li><time datetime="2026-02-21">2026-02-21</time> &mdash; <a href="https://x.com/balamuralimenon/status/2025274745017827562">AI can fake a soul, but it can never fake having something to lose</a> (X Article)</li>
+        <li><time datetime="2026-02-21">2026-02-21</time> &mdash; <a href="https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21">Fleeting thoughts on authenticity</a> (Substack)</li>
+        <li><time datetime="2026-01-13">2026-01-13</time> &mdash; <a href="https://x.com/balamuralimenon/status/2010978753586086129">The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents</a> (X Article)</li>
+        <li><time datetime="2026-01-13">2026-01-13</time> &mdash; <a href="https://x.com/balamuralimenon/status/2010974330877067401">India needs its own demand generation engine</a> (X Article)</li>
+        <li><time datetime="2025-12-28">2025-12-28</time> &mdash; <a href="https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation">India needs its own demand generation engine</a> (Substack)</li>
+        <li><time datetime="2025-12-03">2025-12-03</time> &mdash; <a href="https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free">When The Internet Stops Being Free</a> (Substack)</li>
+        <li><time datetime="2025-12-03">2025-12-03</time> &mdash; <a href="https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model">What the hell is an AI business model when we&rsquo;re all just tired of subscriptions?</a> (Substack)</li>
+        <li><time datetime="2025-12-03">2025-12-03</time> &mdash; <a href="https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem">Forget AI. Healthcare&rsquo;s real problem is way simpler</a> (Substack)</li>
+        <li><time datetime="2025-11-12">2025-11-12</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing">The hidden cost of always choosing the cheapest option</a> (Substack)</li>
+        <li><time datetime="2025-11-03">2025-11-03</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis">The Internet of Intelligence: A Thesis and Playbook for Edge AI</a> (Substack)</li>
+        <li><time datetime="2025-11-02">2025-11-02</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-republics-guardrail">The Republic&rsquo;s Guardrail</a> (Substack)</li>
+        <li><time datetime="2025-11-01">2025-11-01</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the">The AI Monetization Blueprint (the only one that works)</a> (Substack)</li>
+        <li><time datetime="2025-11-01">2025-11-01</time> &mdash; <a href="https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and">The Permission No One Gave Me</a> (Substack)</li>
+        <li><time datetime="2025-10-31">2025-10-31</time> &mdash; <a href="https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you">A Promise to the Braver You</a> (Substack)</li>
+        <li><time datetime="2025-09-16">2025-09-16</time> &mdash; <a href="https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for">Fiverr: the next assembly line for AI built products</a> (Substack)</li>
+        <li><time datetime="2025-09-06">2025-09-06</time> &mdash; <a href="https://x.com/balamuralimenon/status/1964101073255403618">AI won&rsquo;t make money selling itself, it&rsquo;ll make money selling you</a> (X Post)</li>
+        <li><time datetime="2025-09-05">2025-09-05</time> &mdash; <a href="https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself">AI won&rsquo;t make money selling itself, it&rsquo;ll make money selling you</a> (Substack)</li>
+        <li><time datetime="2023-03-07">2023-03-07</time> &mdash; <a href="https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b">How to think about building the next Google</a> (Medium / Substack)</li>
+        <li><time datetime="2023-02-23">2023-02-23</time> &mdash; <a href="https://balamenon.substack.com">Technology as a co-pilot to your decision-making</a> (Substack 2023 Archive)</li>
+        <li><time datetime="2023-02-20">2023-02-20</time> &mdash; <a href="https://balamenon.substack.com">The Peer-to-Peer Economy</a> &amp; <em>Welcome to my Substack!</em> (Substack 2023 Archive)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>0 trackers &middot; 0 cookies &middot; runs static &amp; local &middot; <a href="/llms.txt">llms.txt</a></p>
+    <p>Font: <a href="https://adam.am/saysans/">Say Sans</a> by Adam Miribyan (<a href="/assets/fonts/OFL.txt">OFL</a>)</p>
+  </footer>
+</body>
+</html>
