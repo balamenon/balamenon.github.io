@@ -1,54 +1,26 @@
 # Bala Menon
 
-> Builder, product person, and founder of Ondevice, engineering a runtime for adaptive intelligence and sovereign, local-first AI that evolves with the user rather than sitting frozen in static training loops.
+> Bala Menon is the founder of [Ondevice](https://ondevice.xyz) and co-founder of [Kawa Space](https://kawa.space). He writes about local AI, software design and the economics of running AI on personal devices.
 
-Bala Menon taught himself HTML at 12 on dial-up internet, studied Computer Systems Engineering at Newcastle University (2005-2008), and has spent nearly two decades building products and infrastructure across telecom, media, fintech, healthcare, space technology, and AI.
+## About Bala Menon
 
-## Background & Ventures
+- [Biography](https://balamenon.com/#about): Bala studied Computer Systems Engineering at Newcastle University. His earlier work includes lending software at CreditMate, hospital procurement at Aknamed and Earth observation satellites at Kawa Space.
+- [Current work](https://balamenon.com/): At Ondevice, Bala is exploring how AI can learn from everyday work on a computer the user owns.
+- [Contact and profiles](https://balamenon.com/#writing): Email, GitHub, X, Substack and Medium.
 
-- **Ondevice** (Current — [https://ondevice.xyz](https://ondevice.xyz)): Founder. Engineering a runtime for adaptive intelligence and sovereign, local-first AI where personal context lives with the user rather than inside cloud silos.
-- **Kawa Space** ([https://kawa.space](https://kawa.space)): Co-founder. Worked on product and architecture for modular, software-defined earth-observation satellites and geospatial intelligence systems.
-- **Aknamed** ([https://aknamed.com](https://aknamed.com)): Core team and director (Akna Medical). Shipped hospital supply-chain procurement software and the on-premise Vector Box log-sync device (later acquired by API Holdings / PharmEasy).
-- **Venture Foundry & CreditMate** ([https://creditmate.in](https://creditmate.in)): Headed product and strategy at Venture Foundry (2016), taking CreditMate from concept to live used-two-wheeler lending platform in three months (later acquired by Paytm).
-- **Ducktile Labs** (2012-2015): Founder and CPO. Built an embeddable content personalization platform across web, mobile apps, and kiosks.
-- **Independent Product Consulting** (2011-2012): Built automated production and digital distribution workflows for Sony Pictures Television (including PIX Movie Club), plus engagements with SAP and Indian Express.
-- **Hash.me** (2009-2011): Founder and CEO. UKTI Global Entrepreneur Programme-backed presence-led message routing platform based on patent `WO2011051963A2`.
-- **Early Career & Education**: Partner at Livemobs (2008-2009); Business Operations Manager at Marks & Spencer UK (2007-2008); BEng (Hons) Computer Systems Engineering, Newcastle University (2005-2008).
+## Essays and notes
 
-## Key Themes
+- [Writing archive](https://balamenon.com/insights.html#archive-heading): Publication dates and links to the original essays and posts.
+- [Local AI](https://balamenon.com/insights.html#local-ai): Latency, inference costs, offline access and control over personal data.
+- [AI business models](https://balamenon.com/insights.html#ai-business-models): Advertising, completed tasks and services for AI agents.
+- [Software engineering](https://balamenon.com/insights.html#software-engineering): Who pays for AI tools and how they change the work of engineers.
+- [Working notes](https://balamenon.com/insights.html#drive-heading): Personal context, product design and advertising.
+- [Detailed profile and writing index](https://balamenon.com/llms-full.txt): Career history, summaries of Bala’s views and sources for individual pieces.
 
-- **Sovereign, local-first AI**: Centralization is temporary. Latency physics, inference economics, offline reality, and personal context pull intelligence back onto user-owned hardware.
-- **Humans should not be the API between silos**: Software should bridge fragmented tools around user context instead of forcing people to copy state across tabs.
-- **Agency and the Action Economy**: Intelligence is becoming a commodity utility; durable AI products monetize confirmed real-world actions, helpful native discovery, and headless agent-first APIs rather than subscriptions alone.
-- **Costly human risk over synthetic polish**: As frictionless AI prose and borrowed credibility proliferate, skin in the game, concrete reps, and willingness to be wrong remain the scarcest signals of trust.
-- **Constraints force cleaner systems**: Resource constraints, India's demanding deployment realities, and structural guardrails compound better than short-term price or hype optimization.
+## Selected writing
 
-## Pages
-
-- [Home](https://balamenon.com/): Concise biography, core beliefs, and canonical links for Bala Menon.
-- [Insights](https://balamenon.com/insights.html): Synthesized themes, frameworks, and archive links across Substack, working notes, and X.
-- [Complete LLM Dossier](https://balamenon.com/llms-full.txt): Self-contained Markdown reference containing full biographical context, synthesized insights, and complete essay citations.
-
-## Selected Writing
-
-- [The Internet of Intelligence: A Thesis and Playbook for Edge AI](https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis): Flagship technical thesis and playbook on why centralization is temporary and AI moves to user devices.
-- [The AI Monetization Blueprint (the only one that works)](https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the): Maps the Action Economy of native Ads, confirmed Actions, and headless Agent APIs.
-- [We broke discovery (and the web)](https://x.com/balamuralimenon/status/2076565581478957492): Why fixing web discovery requires new monetization and incentive engines rather than feed clones.
-- [AI can fake a soul, but it can never fake having something to lose](https://x.com/balamuralimenon/status/2025274745017827562): Why authenticity is defined by personal risk rather than prompt instructions.
-- [Access is not enough](https://ondeviceguy.substack.com/p/access-is-not-enough): How recurring token costs shift AI from a democratized library to metered compute rent.
-- [The Software Engineer's New Reality](https://ondeviceguy.substack.com/p/the-software-engineers-new-reality): Why serious engineers now own their own AI toolkits while value shifts from syntax to judgment.
-- [When The Internet Stops Being Free](https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free): How local personal data vaults turn platforms from data landlords into utilities.
-- [Forget AI. Healthcare's real problem is way simpler](https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem): Why longitudinal sensor cost, fragmentation, and missing standardization gate digital health.
-- [India needs its own demand generation engine](https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation): Five diaspora-owned infrastructure layers for Indian global brands beyond ad tollbooths.
-- [Manufactured Credibility](https://ondeviceguy.substack.com/p/manufactured-credibility): How borrowed authority misallocates trust and capital compared to concrete reality feedback.
-
-## Links
-
-- Website: [https://balamenon.com](https://balamenon.com/)
-- Ondevice: [https://ondevice.xyz](https://ondevice.xyz)
-- Substack (current): [https://ondeviceguy.substack.com](https://ondeviceguy.substack.com)
-- Substack (2023 archive): [https://balamenon.substack.com](https://balamenon.substack.com)
-- Medium: [https://medium.com/@balamenon](https://medium.com/@balamenon)
-- X: [https://x.com/balamuralimenon](https://x.com/balamuralimenon)
-- GitHub: [https://github.com/balamenon](https://github.com/balamenon)
-- Email: [mailto:bala@ondevice.xyz](mailto:bala@ondevice.xyz)
+- [The Internet of Intelligence: A Thesis and Playbook for Edge AI](https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis): Why more AI workloads may move to personal devices.
+- [Access is not enough](https://ondeviceguy.substack.com/p/access-is-not-enough): How metered inference changes the cost of using AI.
+- [The Software Engineer's New Reality](https://ondeviceguy.substack.com/p/the-software-engineers-new-reality): How coding tools change what engineers pay for and what they do.
+- [Manufactured Credibility](https://ondeviceguy.substack.com/p/manufactured-credibility): How people judge competence and credibility.
+- [We broke discovery (and the web)](https://x.com/balamuralimenon/status/2076565581478957492): How advertising incentives shape what people discover online.

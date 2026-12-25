@@ -1,10 +1,11 @@
-# Bala Menon — Complete Profile & Synthesized Insights
+# Bala Menon | Biography and writing index
 
-> Builder, product person, small-time drum player, and founder of Ondevice (https://ondevice.xyz), engineering a runtime for adaptive intelligence and sovereign, local-first AI that evolves with the user rather than sitting frozen in static training loops.
+> Bala Menon is the founder of [Ondevice](https://ondevice.xyz) and co-founder of [Kawa Space](https://kawa.space). At Ondevice he works on AI that can learn from everyday work on a computer the user owns.
 
-Canonical site: https://balamenon.com/
-Insights page: https://balamenon.com/insights.html
-Concise index: https://balamenon.com/llms.txt
+[Biography](https://balamenon.com/#about) · [Essays and notes](https://balamenon.com/insights.html) · [Writing archive](https://balamenon.com/insights.html#archive-heading) · [Short index](https://balamenon.com/llms.txt)
+
+The summaries below describe Bala’s views. The dated links in the writing index point to the original publications or their archives.
+
 Contact: bala@ondevice.xyz
 X: https://x.com/balamuralimenon
 
@@ -16,13 +17,13 @@ Bala Menon taught himself HTML at age 12 in May 2000 on a Pentium III and ration
 
 - **Education (2005-2008):** BEng (Hons) in Computer Systems Engineering, Newcastle University, UK. Worked in store operations as Business Operations Manager at Marks & Spencer, UK (Jan 2007 - Mar 2008).
 - **Livemobs (Aug 2008 - Nov 2009):** Partner. Built an embeddable service-routing chat interface across partner websites.
-- **Hash.me (Sep 2009 - Aug 2011):** Founder and CEO. Built a presence-led message routing platform across email, SMS, and social channels (UK telecom value-added services), backed by the UKTI Global Entrepreneur Programme and grounded in patent `WO2011051963A2` (*System and method for enabling communication between users*, issued Oct 7, 2010).
+- **Hash.me (Sep 2009 - Aug 2011):** Founder and CEO. Built a presence-led message routing platform across email, SMS, and social channels (UK telecom value-added services), backed by the UKTI Global Entrepreneur Programme and associated with publication `WO2011051963A2` (*System and method for enabling communication between users*).
 - **Independent Product & Experience Consulting (Jul 2011 - Sep 2012):** Worked with Sony Pictures Television (automating production, post-production, and digital distribution to over one million users and helping create PIX Movie Club), SAP, and Indian Express.
 - **Ducktile Labs (Nov 2012 - Apr 2015):** Founder and CPO. Built an embeddable content personalization platform operating across web, mobile apps, and touch kiosks, individually personalizing news stories across partner publisher sites.
 - **Venture Foundry & CreditMate (2016):** Head of Product Management and Strategy at Venture Foundry (Feb - Aug 2016). Conceptualized, built, and launched CreditMate (https://creditmate.in), India's consumer lending platform for used two-wheelers, from paper concept to live launch and seed funding in three months. CreditMate was later acquired by Paytm.
 - **Aknamed (2018+):** Core team and director at Akna Medical / Aknamed (https://aknamed.com), building a hospital supply-chain procurement and consumption-analytics platform anchored by Vector Box, an on-premise "computer-on-a-stick" tailing local hospital SQL logs into a normalized data stream synchronized selectively to the cloud. Aknamed was later acquired by API Holdings (PharmEasy).
 - **Kawa Space:** Co-founder (https://kawa.space). Worked on product and systems architecture for modular, software-defined earth-observation satellites (3U bus, onboard software, ground stations, and inter-satellite data exchange) designed for post-launch reconfigurability.
-- **Ondevice (Current):** Founder (https://ondevice.xyz). Engineering a runtime for adaptive intelligence and sovereign, local-first AI that decouples commoditized reasoning models from user-owned personal context so intelligence runs locally and evolves continuously with the user.
+- **Ondevice (Current):** Founder (https://ondevice.xyz). Working on local AI that keeps personal context on the user’s own hardware as the models they use change.
 
 ---
 
