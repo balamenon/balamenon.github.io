@@ -6,7 +6,7 @@
 
 - [Biography](https://balamenon.com/#about): Bala studied Computer Systems Engineering at Newcastle University. His earlier work includes lending software at CreditMate, hospital procurement at Aknamed and Earth observation satellites at Kawa Space.
 - [Current work](https://balamenon.com/): At Ondevice, Bala is exploring how AI can learn from everyday work on a computer the user owns.
-- [Contact and profiles](https://balamenon.com/#contact): Email, GitHub and X.
+- [Get in touch](https://balamenon.com/#contact): Use the contact links on Bala’s website.
 
 ## Essays and notes
 
