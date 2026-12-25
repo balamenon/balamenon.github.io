@@ -18,7 +18,6 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/favicon/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-  <link rel="preload" href="/assets/fonts/SaySans.woff2" as="font" type="font/woff2" crossorigin>
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://balamenon.com/">
@@ -42,16 +41,8 @@
   <meta name="twitter:creator" content="@balamuralimenon">
 
   <style>
-    @font-face {
-      font-family: "Say Sans";
-      src: url("/assets/fonts/SaySans.woff2") format("woff2");
-      font-weight: 400;
-      font-style: normal;
-      font-display: swap;
-    }
     body {
-      font-family: "Say Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-variation-settings: "HELP" 100;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 16px;
       line-height: 1.8;
       color: #000;
@@ -64,7 +55,6 @@
     h1 { font-size: 1.5rem; font-weight: 400; line-height: 1.65; margin: 0 0 1rem; }
     h2 { font-size: 1rem; font-weight: 400; line-height: 1.8; margin: 1.35rem 0 0.35rem; }
     ul { margin: 0.35rem 0 1rem; padding-left: 1.5rem; }
-    li ul { margin: 0.25rem 0 0.4rem; }
     a { color: #0000EE; text-decoration: underline; }
     a:visited { color: #551A8B; }
     footer { margin-top: 2.5rem; font-size: 0.875rem; color: #555; }
@@ -74,74 +64,42 @@
 <body>
   <main id="maincontent">
     <h1>Bala Menon</h1>
-    <p>I am a builder, product person, and small-time drum player. Right now I am building sovereign, local-first AI at <a href="https://ondevice.xyz">Ondevice</a>.</p>
+    <p>I’m currently building <a href="https://ondevice.xyz">Ondevice</a>. I’m interested in how AI can learn from the work you do every day and how much of that learning can happen on a computer you own.</p>
 
-    <h2>Some things about me:</h2>
+    <p>I find it a bit odd that I can get an AI to build an entire app for me and still have to explain why we decided against a particular feature a week ago. Chances are I’ve already written that down somewhere on the same computer. I’d quite like to be able to point it there once and get on with my work.</p>
+
+    <h2>A little about me</h2>
+    <p>I taught myself HTML when I was twelve by trying to recreate the Yahoo homepage in Microsoft FrontPage. We had a dial-up connection at the time. I remember being quite taken by the idea that I could put something on the internet without having to ask anyone for permission.</p>
+
+    <p>I went on to study Computer Systems Engineering at Newcastle University. While I was there, I worked in store operations at Marks &amp; Spencer.</p>
+
+    <p>One of the things I’ve enjoyed most about building software is getting to learn how other people do their jobs. I doubt I’d have learnt much about how a hospital buys its supplies or how someone finances a used motorcycle otherwise.</p>
     <ul>
-      <li>I taught myself HTML at twelve on dial-up, cloning Yahoo's homepage in Microsoft FrontPage and realizing you did not need permission to build things for the web.</li>
-      <li>I studied Computer Systems Engineering (BEng Hons) at Newcastle University (2005&ndash;2008) while working in store operations at Marks &amp; Spencer in the UK.</li>
-      <li>After university, I joined Livemobs (2008&ndash;2009) as a partner, working on an embeddable service-routing chat interface for partner sites.</li>
-      <li>I founded Hash.me (2009&ndash;2011), backed by the UKTI Global Entrepreneur Programme, building a presence-led message routing platform across email, SMS, and Twitter (patent WO2011051963A2).</li>
-      <li>From 2011 to 2012, I did independent product consulting for Sony Pictures Television (helping create and automate PIX Movie Club across production and digital distribution), SAP, and The Indian Express.</li>
-      <li>I founded Ducktile Labs (2012&ndash;2015) to build an embeddable content personalization platform for publishers across the web, mobile apps, and touch kiosks.</li>
-      <li>In 2016, I headed product and strategy at Venture Foundry, taking <a href="https://creditmate.in">CreditMate</a> from an early concept to a live used-two-wheeler lending platform (later acquired by Paytm).</li>
-      <li>As part of the core team and a director at <a href="https://aknamed.com">Aknamed</a> (Akna Medical), I helped design and ship hospital procurement software alongside the on-premise Vector Box log-sync device (later acquired by API Holdings / PharmEasy).</li>
-      <li>I co-founded <a href="https://kawa.space">Kawa Space</a>, working on product and system architecture for modular, software-defined earth-observation satellites.</li>
-      <li>Now I am building <a href="https://ondevice.xyz">Ondevice</a>, engineering a runtime for adaptive intelligence and sovereign, local-first AI that evolves with the user rather than sitting frozen in static training loops.</li>
+      <li>I started out at Livemobs and later founded Hash.me. We were trying to figure out how to get a message to someone over email, SMS or Twitter, depending on where they were available.</li>
+      <li>I did some product consulting for Sony Pictures Television, SAP and The Indian Express. I then started Ducktile Labs to help publishers personalise what people saw on their websites, apps and kiosks.</li>
+      <li>At Venture Foundry, I helped get <a href="https://creditmate.in">CreditMate</a> off the ground. We made it easier for people to get a loan to buy a second-hand two-wheeler.</li>
+      <li>At <a href="https://aknamed.com">Aknamed</a>, I worked on software hospitals used to buy medical supplies. We also built a little device called the Vector Box to keep data in sync with hospital systems.</li>
+      <li>I co-founded <a href="https://kawa.space">Kawa Space</a>, where I worked on product and systems design for Earth observation satellites.</li>
     </ul>
 
-    <h2>Some things I believe:</h2>
+    <p>Outside of work, I play the drums a little.</p>
+
+    <h2>A few things I keep coming back to</h2>
     <ul>
-      <li>Centralization in computing is always temporary.
-        <ul>
-          <li>Cloud inference runs into physics (latency, offline reality) and unit economics sooner than people expect.</li>
-          <li>Intelligence works better when it stays near your own context on hardware you own, rather than streaming your life into someone else's servers.</li>
-        </ul>
-      </li>
-      <li>People shouldn't have to act as the API between silos.
-        <ul>
-          <li>The web was built for documents, and much of the agentic web is being built for platforms, leaving people to manually copy context between disconnected apps.</li>
-          <li>Software should organize around explicit user intent and local memory instead of renting back your own history on a meter.</li>
-        </ul>
-      </li>
-      <li>The real product of AI is agency, not intelligence.
-        <ul>
-          <li>Raw intelligence is becoming a utility, and subscriptions struggle when incumbents can bundle answers for free.</li>
-          <li>Durable systems will rely on helpful, contextually legitimate discovery, confirmed real-world actions, and headless agent APIs&mdash;and fixing discovery means aligning those incentives rather than cloning old feeds.</li>
-        </ul>
-      </li>
-      <li>Costly human risk is the last credible signal left.
-        <ul>
-          <li>A soul.md prompt is a costume, not a soul, because a model has nothing to lose.</li>
-          <li>As synthetic polish gets cheap, vulnerability, owning your mistakes, and skin in the game matter far more than borrowed credibility.</li>
-        </ul>
-      </li>
-      <li>Insights fade unless you turn them into reusable plumbing.
-        <ul>
-          <li>An insight helps once; turning a hard-won lesson into infrastructure, working software, or clear frameworks helps repeatedly.</li>
-          <li>Most bottlenecks in healthcare, logistics, and discovery are unglamorous plumbing problems disguised as intelligence problems.</li>
-        </ul>
-      </li>
-      <li>Constraints force cleaner design.
-        <ul>
-          <li>Trying to get the same outcome with strictly less input strips away everything non-essential.</li>
-          <li>Going from zero to one is painting&mdash;adding what does not exist yet&mdash;while going from one to a hundred is sculpting, cutting away everything that gets in the way.</li>
-        </ul>
-      </li>
+      <li>I’d like to be able to change the AI I use as easily as I change my browser. I’m quite happy to try a better model. I’m less keen on having to introduce myself to it all over again.</li>
+      <li>Every time I copy a tracking number from an email and paste it into a courier’s website, I wonder why I’m the one integrating the two systems.</li>
+      <li>When someone writes about a company they’ve built, I’m usually most interested in what they got wrong, how long it took them to realise it and what they did about it.</li>
+      <li>One of my favourite engineering problems is figuring out how to get the same result with a fraction of the computing power. It changes who can afford to use what you’ve built.</li>
     </ul>
 
-    <h2>Writing &amp; links:</h2>
-    <ul>
-      <li><a href="/insights.html">Unique insights from my Substack, Drive notes, and X</a>.</li>
-      <li>Essays and notes on <a href="https://ondeviceguy.substack.com">Substack</a>, with earlier writing from 2023 on <a href="https://balamenon.substack.com">balamenon.substack.com</a> and <a href="https://medium.com/@balamenon">Medium</a>.</li>
-      <li>Short-form writing on X (<a href="https://x.com/balamuralimenon">@balamuralimenon</a>) and public notes and code on <a href="https://github.com/balamenon">GitHub</a>.</li>
-      <li>You can reach me by email at <!--email_off--><a href="mailto:bala@ondevice.xyz">bala@ondevice.xyz</a><!--/email_off-->.</li>
-    </ul>
+    <h2>Writing and getting in touch</h2>
+    <p>I write occasionally on <a href="https://ondeviceguy.substack.com">Substack</a>. I’ve put together <a href="/insights.html">a few notes from my writing</a> here. Some of my older pieces are on <a href="https://balamenon.substack.com">my old Substack</a> and <a href="https://medium.com/@balamenon">Medium</a>.</p>
+
+    <p>You can find me on <a href="https://x.com/balamuralimenon">X</a> and <a href="https://github.com/balamenon">GitHub</a>. If you’d like to get in touch, please write to me at <!--email_off--><a href="mailto:bala@ondevice.xyz">bala@ondevice.xyz</a><!--/email_off-->.</p>
   </main>
 
   <footer>
     <p>0 trackers &middot; 0 cookies &middot; runs static &amp; local &middot; <a href="/llms.txt">llms.txt</a></p>
-    <p>Font: <a href="https://adam.am/saysans/">Say Sans</a> by Adam Miribyan (<a href="/assets/fonts/OFL.txt">OFL</a>)</p>
   </footer>
 </body>
 </html>
