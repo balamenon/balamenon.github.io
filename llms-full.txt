@@ -10,7 +10,7 @@ Email: bala@ondevice.xyz
 
 ## Background
 
-- Taught himself HTML at 12 on dial-up, cloning Yahoo's homepage in FrontPage.
+- Taught himself programming at 12 on dial-up, cloning Yahoo's homepage in FrontPage.
 - Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); worked retail on the side.
 - Livemobs (2008-2009): embeddable chat routing for partner sites.
 - Hash.me (2009-2011): presence-led messaging across email, SMS, and Twitter; UKTI-backed; patent `WO2011051963A2`.
