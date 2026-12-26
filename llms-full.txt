@@ -1,6 +1,6 @@
 # Bala Menon
 
-> Builder of [Ondevice](https://ondevice.xyz) (local-first AI). Earlier: CreditMate, Aknamed, Kawa Space.
+> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed and Kawa Space.
 
 Canonical: https://balamenon.com/
 Insights: https://balamenon.com/insights.html
@@ -11,15 +11,15 @@ Email: bala@ondevice.xyz
 ## Background
 
 - Taught himself HTML at 12 on dial-up, cloning Yahoo's homepage in FrontPage.
-- Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); store ops at Marks & Spencer UK.
+- Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); worked retail on the side.
 - Livemobs (2008-2009): embeddable chat routing for partner sites.
 - Hash.me (2009-2011): presence-led messaging across email, SMS, and Twitter; UKTI-backed; patent `WO2011051963A2`.
-- Consulting (2011-2012): Sony Pictures Television (PIX Movie Club), SAP, The Indian Express.
+- Independent product consulting (2011-2012): media and enterprise software teams.
 - Ducktile Labs (2012-2015): content personalization for publishers across web, apps, and kiosks.
 - CreditMate via Venture Foundry (2016): used two-wheeler lending; later acquired by Paytm.
-- Aknamed: hospital procurement software and Vector Box log-sync device; later acquired by API Holdings / PharmEasy.
+- Aknamed: co-founded; hospital procurement software and Vector Box log-sync device; later acquired by API Holdings / PharmEasy.
 - Kawa Space: co-founded; modular, software-defined Earth observation satellites.
-- Ondevice (now): sovereign, local-first AI that learns on a computer you own.
+- Ondevice (now): the private memory and action engine for your own life — everything you save, remembered and acted on, on your own device.
 
 ## Core ideas
 

@@ -1,6 +1,6 @@
 # Bala Menon
 
-> Builder of [Ondevice](https://ondevice.xyz) (local-first AI). Earlier: CreditMate, Aknamed, Kawa Space.
+> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed and Kawa Space.
 
 ## About
 
@@ -10,8 +10,8 @@
 
 ## Key beliefs
 
-- Centralization in computing is temporary; personal context belongs on a machine you own.
-- People shouldn't be the API between silos.
+- Your own life shouldn't sit unindexed on your phone; private memory belongs on hardware you already own.
+- Centralization in computing is temporary; personal context shouldn't be rented back per token.
 - The product of AI is agency, not intelligence.
 - Fixing the web means fixing incentives, not cloning feeds.
 - Authenticity is self-risk; a `soul.md` prompt is a costume, not a soul.
