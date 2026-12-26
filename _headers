@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src https://balamenon.com/cdn-cgi/scripts/ 'sha256-bCvnirJxNMbti+9utdE1msEM7rEcKk0WgJKrwguZ8Ok=' 'sha256-JyEZVw5Ccf7DKLqrmTAH8rtvj9Y1f6yBQxpNDOfdIX8='; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src https://balamenon.com/cdn-cgi/scripts/ 'sha256-JKUYvjQJjexr+k6mwdJEYlkag9YrV0ayTLMeRUelxXc=' 'sha256-iZYUY0bemAXXEybA2w8afyHVpPuHQp57Pf1Q3iGhWRQ='; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY

@@ -5,17 +5,17 @@
 ## About
 
 - [Home](https://balamenon.com/): Bio, beliefs, and links.
-- [Insights](https://balamenon.com/insights.html): Notes, beliefs, and rules of thumb distilled from Substack, Drive notes, and X.
-- [Full dossier](https://balamenon.com/llms-full.txt): Background, philosophy, rules of thumb, and dated archive.
+- [Insights](https://balamenon.com/insights.html): Full notes, frameworks, philosophy, and rules of thumb distilled from Substack, Drive notes, and X.
+- [Full dossier](https://balamenon.com/llms-full.txt): Background, detailed ideas, rules of thumb, and dated archive.
 
 ## Key beliefs
 
-- Raw intelligence is a commodity; instinct (taste, judgment, lived context) is the scarcity.
-- Incentives always win; privacy theater is a policy promise, local hardware is a physics guarantee.
-- The web is moving from attention to agency: people will authorize outcomes, not clicks.
-- Utility beats ideology; eliminate the empty-state death spiral; stay close to the metal.
-- Every city runs a different status engine; people decide with gut trust before logic.
-- Live the questions; act with full intensity, detach from the outcome; take radical ownership.
+- Raw intelligence (System 2) is becoming a commodity; instinct (System 1 — taste, judgment, lived context) is the new scarcity.
+- Incentives always win: privacy theater is a policy promise, while keeping data on your own hardware is a physics guarantee.
+- The web is shifting from attention to agency — people will authorize outcomes, not clicks, through proxies negotiating on their behalf.
+- Utility beats ideology; eliminate the empty-state death spiral; stay close to the metal; build one atomic product at a time.
+- Every city runs a different status engine; people decide with gut trust long before logic.
+- Live the questions; act with full intensity and detach from ego-clinging to the outcome; take radical ownership.
 
 ## Links
 
