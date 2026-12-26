@@ -10,7 +10,7 @@ Email: bala@ondevice.xyz
 
 ## Background
 
-- From Kerala; lived in the UK and Mumbai; now based in Dubai, usually with a few hundred physical books in tow.
+- Lived in the UK and Mumbai; now based in Dubai.
 - Taught himself programming at 12 on a Pentium III with rationed dial-up vouchers, cloning Yahoo's homepage in FrontPage.
 - Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); worked retail on the side.
 - Writes code for almost everything he builds; prefers staying close to the metal where real constraints live.
