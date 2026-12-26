@@ -1,26 +1,28 @@
 # Bala Menon
 
-> Bala Menon is the founder of [Ondevice](https://ondevice.xyz) and co-founder of [Kawa Space](https://kawa.space). He writes about local AI, software design and the economics of running AI on personal devices.
+> Builder of [Ondevice](https://ondevice.xyz) (local-first AI). Earlier: CreditMate, Aknamed, Kawa Space.
 
-## About Bala Menon
+## About
 
-- [Biography](https://balamenon.com/#about): Bala studied Computer Systems Engineering at Newcastle University. His earlier work includes lending software at CreditMate, hospital procurement at Aknamed and Earth observation satellites at Kawa Space.
-- [Current work](https://balamenon.com/): At Ondevice, Bala is exploring how AI can learn from everyday work on a computer the user owns.
-- [Get in touch](https://balamenon.com/#contact): Use the contact links on Bala’s website.
+- [Home](https://balamenon.com/): Bio, beliefs, and links.
+- [Insights](https://balamenon.com/insights.html): Notes distilled from Substack, Drive notes, and X.
+- [Full dossier](https://balamenon.com/llms-full.txt): Background, beliefs, notes, and dated archive.
 
-## Essays and notes
+## Key beliefs
 
-- [Writing archive](https://balamenon.com/insights.html#archive-heading): Publication dates and links to the original essays and posts.
-- [Local AI](https://balamenon.com/insights.html#local-ai): How long a computer should remember a preference and who can use it.
-- [AI business models](https://balamenon.com/insights.html#ai-business-models): How booking commissions can affect the advice an assistant gives.
-- [Software engineering](https://balamenon.com/insights.html#software-engineering): Who pays for AI tools and how they change the work of engineers.
-- [Hospital software](https://balamenon.com/insights.html#healthcare-and-distribution): How a small change to a form can add up to hours of work for hospital staff.
-- [Detailed profile and writing index](https://balamenon.com/llms-full.txt): Career history, summaries of Bala’s views and sources for individual pieces.
+- Centralization in computing is temporary; personal context belongs on a machine you own.
+- People shouldn't be the API between silos.
+- The product of AI is agency, not intelligence.
+- Fixing the web means fixing incentives, not cloning feeds.
+- Authenticity is self-risk; a `soul.md` prompt is a costume, not a soul.
+- Most "AI problems" are plumbing problems.
+- Constraints force cleaner design. 0 to 1 is painting; 1 to 100 is sculpting.
 
-## Selected writing
+## Links
 
-- [The Internet of Intelligence: A Thesis and Playbook for Edge AI](https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis): Why more AI workloads may move to personal devices.
-- [Access is not enough](https://ondeviceguy.substack.com/p/access-is-not-enough): How metered inference changes the cost of using AI.
-- [The Software Engineer's New Reality](https://ondeviceguy.substack.com/p/the-software-engineers-new-reality): How coding tools change what engineers pay for and what they do.
-- [Manufactured Credibility](https://ondeviceguy.substack.com/p/manufactured-credibility): How people judge competence and credibility.
-- [We broke discovery (and the web)](https://x.com/balamuralimenon/status/2076565581478957492): How advertising incentives shape what people discover online.
+- Ondevice: https://ondevice.xyz
+- Substack: https://ondeviceguy.substack.com
+- Earlier writing: https://balamenon.substack.com and https://medium.com/@balamenon
+- X: https://x.com/balamuralimenon
+- GitHub: https://github.com/balamenon
+- Email: bala@ondevice.xyz

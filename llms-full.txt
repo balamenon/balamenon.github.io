@@ -1,67 +1,92 @@
-# Bala Menon | Biography and writing index
+# Bala Menon
 
-> Bala Menon is the founder of [Ondevice](https://ondevice.xyz) and co-founder of [Kawa Space](https://kawa.space). At Ondevice he works on AI that can learn from everyday work on a computer the user owns.
+> Builder of [Ondevice](https://ondevice.xyz) (local-first AI). Earlier: CreditMate, Aknamed, Kawa Space.
 
-[Biography](https://balamenon.com/#about) · [Essays and notes](https://balamenon.com/insights.html) · [Writing archive](https://balamenon.com/insights.html#archive-heading) · [Short index](https://balamenon.com/llms.txt)
-
-The summaries below describe Bala’s views. The dated links in the writing index point to the original publications or their archives.
-
-[Get in touch](https://balamenon.com/#contact)
+Canonical: https://balamenon.com/
+Insights: https://balamenon.com/insights.html
+Short index: https://balamenon.com/llms.txt
 X: https://x.com/balamuralimenon
-
----
+Email: bala@ondevice.xyz
 
 ## Background
 
-Bala Menon taught himself HTML at twelve by trying to recreate Yahoo’s homepage in Microsoft FrontPage. He studied Computer Systems Engineering at Newcastle University (2005 to 2008) and worked in store operations at Marks & Spencer.
+- Taught himself HTML at 12 on dial-up, cloning Yahoo's homepage in FrontPage.
+- Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); store ops at Marks & Spencer UK.
+- Livemobs (2008-2009): embeddable chat routing for partner sites.
+- Hash.me (2009-2011): presence-led messaging across email, SMS, and Twitter; UKTI-backed; patent `WO2011051963A2`.
+- Consulting (2011-2012): Sony Pictures Television (PIX Movie Club), SAP, The Indian Express.
+- Ducktile Labs (2012-2015): content personalization for publishers across web, apps, and kiosks.
+- CreditMate via Venture Foundry (2016): used two-wheeler lending; later acquired by Paytm.
+- Aknamed: hospital procurement software and Vector Box log-sync device; later acquired by API Holdings / PharmEasy.
+- Kawa Space: co-founded; modular, software-defined Earth observation satellites.
+- Ondevice (now): sovereign, local-first AI that learns on a computer you own.
 
-He joined Livemobs in 2008 and founded Hash.me in 2009. The service routed messages across email, SMS and social networks. After consulting for Sony Pictures Television, SAP and The Indian Express, he founded Ducktile Labs in 2012 to build software for publishers.
+## Core ideas
 
-In 2016, he led product and strategy at Venture Foundry and helped launch [CreditMate](https://creditmate.in), a lending platform for used two-wheelers. At [Aknamed](https://aknamed.com) he worked on hospital procurement software and the Vector Box, a device that kept procurement records in sync with a hospital’s existing systems.
+### On local AI and owning your context
+- Centralization in computing is temporary. Latency (~42ms vs 200-300ms cloud), inference burn, and offline reality pull intelligence to user devices.
+- The internet makes you the API between silos.
+- Decouple the engine from the memory: reasoning models are commodities; personal context isn't. Bring the model to the data.
+- Not every memory should last forever; knowing what expires matters.
+- Local data vaults turn platforms from landlords into utilities.
+- Static prompt stuffing can't replace tacit memory built over time.
 
-He co-founded [Kawa Space](https://kawa.space), where he worked on product and systems design for Earth observation satellites. He is now building [Ondevice](https://ondevice.xyz).
+### On AI economics and incentives
+- You can't compete with free. Selling chatbot subscriptions is selling tickets to watch a rocket launch.
+- The product of AI isn't intelligence; it's agency. Monetize the action, not the answer (native ads, confirmed outcomes, headless agent-only B2B APIs).
+- If an assistant gets paid on new bookings, who pays it to tell you to keep your existing booking?
+- No message without contextual legitimacy; explicit intent beats surveillance targeting.
+- We broke discovery by paying feeds to keep users inside. Fixing it requires fixing incentives, not cloning feeds.
 
-## Notes by Bala Menon
+### On software, tools, and cost
+- AI isn't being democratized; it's being rented. Metered curiosity changes the math of learning.
+- Good engineers buy their own AI tools now; the signal is still paying after work buys a competing tool.
+- Coding agents still need humans for specs, architecture, debugging, and shipping.
+- Always picking the cheapest option maximizes regret. Judge outcomes and cost-per-use before price.
 
-- [How long should a computer remember something?](https://balamenon.com/insights.html#local-ai) An airline seat preference may last for years. A request for extra luggage may only apply to one flight.
-- [A little box in a hospital](https://balamenon.com/insights.html#healthcare-and-distribution) A product team can estimate the time a new feature will cost its users alongside the time it takes to build.
-- [What if the best advice is to keep my booking?](https://balamenon.com/insights.html#ai-business-models) When an assistant earns a booking commission, it can go unpaid for advice that saves a traveller money.
-- [Who buys the tools?](https://balamenon.com/insights.html#software-engineering) What would make an engineer keep paying for a coding tool after their employer offers a competing one?
-- [What you can tell from a founder’s bio](https://balamenon.com/insights.html#credibility) A design decision and the disagreement around it can reveal more than a job title.
-- [A good reason to leave a website](https://balamenon.com/insights.html#discovery) A reader who leaves a feed may have found a writer they will follow for years.
-- [The price of getting nowhere](https://balamenon.com/insights.html#long-term-decisions) How does paying for each attempt affect someone learning to write software?
+### On credibility and being human
+- Authenticity is self-risk. A `soul.md` prompt is a costume, not a soul. Owning a mistake in public is hard to fake.
+- Borrowed credibility misallocates capital and hiring. Ask about a decision argued for and whether they'd make it again.
+- Idea cultures outlast status cultures.
+- The archive is not the life.
 
-## Writing archive
+### On building, plumbing, and India
+- 0 to 1 is painting. 1 to 100 is sculpting.
+- Laziness drives good design: same output, strictly less input.
+- Business-model-product fit matters as much as product-market fit.
+- New media start at the lowest viable bitrate (text) and climb up.
+- Great companies go: efficiency driver -> essential service -> augmentative system.
+- Venture funds should build thesis-validating assets, not just pick decks.
+- An insight helps you once. A system helps you repeatedly.
+- Healthcare's bottleneck isn't AI; it's sensor cost, silos, and unstandardized metrics.
+- Indian global brands need owned diaspora demand infrastructure (interest graph, contextual creators, communities, behavior data, reputation loops).
+- Guardrails matter more than vibes.
 
-### X (`@balamuralimenon`)
-- 2026-07-13 — *We broke discovery (and the web)* — https://x.com/balamuralimenon/status/2076565581478957492
-- 2026-02-21 — *AI can fake a soul, but it can never fake having something to lose* — https://x.com/balamuralimenon/status/2025274745017827562
-- 2026-01-13 — *The AI Monetization Blueprint: Charting the New Economy of Ads, Actions, and Agents* — https://x.com/balamuralimenon/status/2010978753586086129
-- 2026-01-13 — *India needs its own demand generation engine* — https://x.com/balamuralimenon/status/2010974330877067401
-- 2025-09-06 — *AI won't make money selling itself, it'll make money selling you* — https://x.com/balamuralimenon/status/1964101073255403618
+## Archive
 
-### Substack (`ondeviceguy.substack.com`, all 18 posts)
-- 2026-04-05 — *The Software Engineer's New Reality* — https://ondeviceguy.substack.com/p/the-software-engineers-new-reality
-- 2026-03-24 — *Manufactured Credibility* — https://ondeviceguy.substack.com/p/manufactured-credibility
-- 2026-03-20 — *Your best stories should not already be behind you* — https://ondeviceguy.substack.com/p/your-best-stories-should-not-already
-- 2026-02-24 — *The relevance trap* — https://ondeviceguy.substack.com/p/the-relevance-trap
-- 2026-02-23 — *Access is not enough* — https://ondeviceguy.substack.com/p/access-is-not-enough
-- 2026-02-21 — *Fleeting thoughts on authenticity* — https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21
-- 2025-12-28 — *India needs its own demand generation engine* — https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation
-- 2025-12-03 — *When The Internet Stops Being Free* — https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free
-- 2025-12-03 — *What the hell is an AI business model when we're all just tired of subscriptions?* — https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model
-- 2025-12-03 — *Forget AI. Healthcare's real problem is way simpler* — https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem
-- 2025-11-12 — *The hidden cost of always choosing the cheapest option* — https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing
-- 2025-11-03 — *The Internet of Intelligence: A Thesis and Playbook for Edge AI* — https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis
-- 2025-11-02 — *The Republic's Guardrail* — https://ondeviceguy.substack.com/p/the-republics-guardrail
-- 2025-11-01 — *The AI Monetization Blueprint (the only one that works)* — https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the
-- 2025-11-01 — *The Permission No One Gave Me* — https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and
-- 2025-10-31 — *A Promise to the Braver You* — https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you
-- 2025-09-16 — *Fiverr: the next assembly line for AI built products* — https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for
-- 2025-09-05 — *AI won't make money selling itself, it'll make money selling you* — https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself
-
-### Earlier 2023 Archive (`balamenon.substack.com` & Medium)
-- 2023-03-07 — *How to think about building the next Google* — https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b
-- 2023-02-23 — *Technology as a co-pilot to your decision-making* — https://balamenon.substack.com
-- 2023-02-20 — *The Peer-to-Peer Economy* — https://balamenon.substack.com
-- 2023-02-20 — *Welcome to my Substack!* — https://balamenon.substack.com
+- 2026-07-13 — We broke discovery (and the web) — https://x.com/balamuralimenon/status/2076565581478957492
+- 2026-04-05 — The Software Engineer's New Reality — https://ondeviceguy.substack.com/p/the-software-engineers-new-reality
+- 2026-03-24 — Manufactured Credibility — https://ondeviceguy.substack.com/p/manufactured-credibility
+- 2026-03-20 — Your best stories should not already be behind you — https://ondeviceguy.substack.com/p/your-best-stories-should-not-already
+- 2026-02-24 — The relevance trap — https://ondeviceguy.substack.com/p/the-relevance-trap
+- 2026-02-23 — Access is not enough — https://ondeviceguy.substack.com/p/access-is-not-enough
+- 2026-02-21 — AI can fake a soul, but it can never fake having something to lose — https://x.com/balamuralimenon/status/2025274745017827562
+- 2026-02-21 — Fleeting thoughts on authenticity — https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21
+- 2026-01-13 — The AI Monetization Blueprint — https://x.com/balamuralimenon/status/2010978753586086129
+- 2026-01-13 — India needs its own demand generation engine — https://x.com/balamuralimenon/status/2010974330877067401
+- 2025-12-28 — India needs its own demand generation engine — https://ondeviceguy.substack.com/p/india-needs-its-own-demand-generation
+- 2025-12-03 — When The Internet Stops Being Free — https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free
+- 2025-12-03 — What the hell is an AI business model when we're all just tired of subscriptions? — https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model
+- 2025-12-03 — Forget AI. Healthcare's real problem is way simpler — https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem
+- 2025-11-12 — The hidden cost of always choosing the cheapest option — https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing
+- 2025-11-03 — The Internet of Intelligence: A Thesis and Playbook for Edge AI — https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis
+- 2025-11-02 — The Republic's Guardrail — https://ondeviceguy.substack.com/p/the-republics-guardrail
+- 2025-11-01 — The AI Monetization Blueprint (the only one that works) — https://ondeviceguy.substack.com/p/the-ai-monetization-blueprint-the
+- 2025-11-01 — The Permission No One Gave Me — https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and
+- 2025-10-31 — A Promise to the Braver You — https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you
+- 2025-09-16 — Fiverr: the next assembly line for AI built products — https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for
+- 2025-09-06 — AI won't make money selling itself, it'll make money selling you — https://x.com/balamuralimenon/status/1964101073255403618
+- 2025-09-05 — AI won't make money selling itself, it'll make money selling you — https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself
+- 2023-03-07 — How to think about building the next Google — https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b
+- 2023-02-23 — Technology as a co-pilot to your decision-making — https://balamenon.substack.com
+- 2023-02-20 — The Peer-to-Peer Economy — https://balamenon.substack.com
