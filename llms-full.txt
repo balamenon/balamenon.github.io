@@ -1,6 +1,6 @@
 # Bala Menon
 
-> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed and Kawa Space.
+> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed, Kawa Space, and Ducktile Labs. Based in Dubai.
 
 Canonical: https://balamenon.com/
 Insights: https://balamenon.com/insights.html
@@ -10,57 +10,82 @@ Email: bala@ondevice.xyz
 
 ## Background
 
+- Originally from Kodungallur, Kerala; lived in the UK and Mumbai; now based in Dubai.
 - Taught himself programming at 12 on dial-up, cloning Yahoo's homepage in FrontPage.
 - Computer Systems Engineering (BEng Hons), Newcastle University (2005-2008); worked retail on the side.
+- Speaks English, Hindi, Malayalam, and German. Usually moves with a few hundred physical books in tow.
+- Stays close to the metal and writes code for almost everything he builds.
 - Livemobs (2008-2009): embeddable chat routing for partner sites.
-- Hash.me (2009-2011): presence-led messaging across email, SMS, and Twitter; UKTI-backed; patent `WO2011051963A2`.
+- Hash.me (2009-2011): invented and patented presence-led message routing across email, SMS, and Twitter; UKTI-backed (`WO2011051963A2`).
 - Independent product consulting (2011-2012): media and enterprise software teams.
-- Ducktile Labs (2012-2015): content personalization for publishers across web, apps, and kiosks.
-- CreditMate via Venture Foundry (2016): used two-wheeler lending; later acquired by Paytm.
+- Ducktile Labs (2012-2015): co-founded; real-time content personalization across web, apps, and kiosks.
+- CreditMate via Venture Foundry (2016): led product from paper to launch in three months; later acquired by Paytm.
 - Aknamed: co-founded; hospital procurement software and Vector Box log-sync device; later acquired by API Holdings / PharmEasy.
 - Kawa Space: co-founded; modular, software-defined Earth observation satellites.
-- Ondevice (now): the private memory and action engine for your own life — everything you save, remembered and acted on, on your own device.
+- Ondevice (now): private memory and action engine for your own life — everything you save, remembered and acted on, on your own device.
 
 ## Core ideas
 
-### On local AI and owning your context
-- Centralization in computing is temporary. Latency (~42ms vs 200-300ms cloud), inference burn, and offline reality pull intelligence to user devices.
-- The internet makes you the API between silos.
-- Decouple the engine from the memory: reasoning models are commodities; personal context isn't. Bring the model to the data.
-- Not every memory should last forever; knowing what expires matters.
-- Local data vaults turn platforms from landlords into utilities.
-- Static prompt stuffing can't replace tacit memory built over time.
+### On intelligence, instinct, and personal sovereignty
+- Raw intelligence (System 2) is becoming a commodity rentable for pennies; instinct (System 1 — taste, judgment, lived context) is the new scarcity. Cloud LLMs default to the global average; the right answer is the one that fits *you*.
+- Centralization in computing is temporary. Latency (~42ms vs 200-300ms cloud), inference burn, and offline reality pull intelligence to hardware you already own.
+- Privacy theater is a policy promise; architectural sovereignty is a physics guarantee.
+- The internet makes you the API between silos. Decouple the engine from the memory so you can switch models without re-introducing yourself.
+- Technology should work for you, not at you: ambient, zero-prompt, zero-folder software that protects cognitive autonomy.
 
 ### On AI economics and incentives
+- Incentives always win; a system serves whoever pays for its electricity.
 - You can't compete with free. Selling chatbot subscriptions is selling tickets to watch a rocket launch.
-- The product of AI isn't intelligence; it's agency. Monetize the action, not the answer (native ads, confirmed outcomes, headless agent-only B2B APIs).
-- If an assistant gets paid on new bookings, who pays it to tell you to keep your existing booking?
-- No message without contextual legitimacy; explicit intent beats surveillance targeting.
+- The product of AI isn't intelligence; it's agency. People will authorize outcomes, not clicks (native ads, confirmed outcomes, headless agent-only B2B APIs).
 - We broke discovery by paying feeds to keep users inside. Fixing it requires fixing incentives, not cloning feeds.
-
-### On software, tools, and cost
 - AI isn't being democratized; it's being rented. Metered curiosity changes the math of learning.
-- Good engineers buy their own AI tools now; the signal is still paying after work buys a competing tool.
-- Coding agents still need humans for specs, architecture, debugging, and shipping.
-- Always picking the cheapest option maximizes regret. Judge outcomes and cost-per-use before price.
 
-### On credibility and being human
+### On building products and companies
+- Don't build a tool; build an augmentative system (efficiency driver -> essential service -> extension of identity).
+- Utility beats ideology every time. Make the sovereign version meaningfully better in under 90 seconds.
+- Eliminate the empty-state death spiral: show value before asking for logins or setup. Hide the machinery; ship the feeling.
+- Build one atomic product, not a holding company. Stay close to the metal; small, high-agency teams beat bloated orgs.
+- Good engineers buy their own AI tools now; coding agents still need humans for specs, architecture, debugging, and shipping.
+- One year on the ground beats ten years of armchair theorizing. 0 to 1 is painting; 1 to 100 is sculpting.
+
+### On agency, strategy, and attention
+- Taste and conviction beat discounts and consensus.
+- Own your narrative; go direct. Spread conviction from the inside out.
+- Every problem is a systems design problem, including your own mind. Quarantine shiny new ideas for 72 hours.
+- Guard signal-to-noise ratio ruthlessly: sleep, attention, aggressive unsubscribing, physical books.
+- Persistence with a dash of mad optimism compounds. An insight helps once; a system helps repeatedly.
+
+### On human nature, status, and credibility
+- Every city runs a different status engine; learn the OS before you play.
+- People decide with gut trust long before logic.
 - Authenticity is self-risk. A `soul.md` prompt is a costume, not a soul. Owning a mistake in public is hard to fake.
-- Borrowed credibility misallocates capital and hiring. Ask about a decision argued for and whether they'd make it again.
-- Idea cultures outlast status cultures.
+- Borrowed credibility misallocates capital and hiring. Idea cultures outlast status cultures.
+- Good personalization should widen curiosity, not trap people in outrage loops.
 - The archive is not the life.
 
-### On building, plumbing, and India
-- 0 to 1 is painting. 1 to 100 is sculpting.
-- Laziness drives good design: same output, strictly less input.
-- Business-model-product fit matters as much as product-market fit.
-- New media start at the lowest viable bitrate (text) and climb up.
-- Great companies go: efficiency driver -> essential service -> augmentative system.
-- Venture funds should build thesis-validating assets, not just pick decks.
-- An insight helps you once. A system helps you repeatedly.
+### On plumbing, India, and guardrails
 - Healthcare's bottleneck isn't AI; it's sensor cost, silos, and unstandardized metrics.
 - Indian global brands need owned diaspora demand infrastructure (interest graph, contextual creators, communities, behavior data, reputation loops).
 - Guardrails matter more than vibes.
+
+### On philosophy and inner clarity
+- Live the questions; forcing premature answers produces brittle lives and shallow work.
+- Act with full intensity; detach from ego-clinging to the outcome.
+- Take radical ownership. Blame is a sedative.
+- Show up for the people who matter.
+
+## Rules of thumb
+
+- Time is the real scarcity; friction is the real enemy.
+- Ship the proof, not the deck.
+- Open standards for infrastructure; ruthless simplicity for interfaces.
+- Never confuse motion with progress, or engagement with trust.
+- If a product needs a tutorial to feel useful, the design isn't finished.
+- High-conviction yeses; fast, clean nos.
+- Protect your mornings, your sleep, and your quiet hours like production infrastructure.
+- Study how things actually work under the hood — silicon, status, or your own habits.
+- Build things that compound while you sleep.
+- Keep updating your map; stay grounded in who you are.
 
 ## Archive
 

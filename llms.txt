@@ -1,22 +1,21 @@
 # Bala Menon
 
-> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed and Kawa Space.
+> Builder of [Ondevice](https://ondevice.xyz) (private memory and action engine on your own device). Co-founded Aknamed, Kawa Space, and Ducktile Labs. Based in Dubai.
 
 ## About
 
 - [Home](https://balamenon.com/): Bio, beliefs, and links.
-- [Insights](https://balamenon.com/insights.html): Notes distilled from Substack, Drive notes, and X.
-- [Full dossier](https://balamenon.com/llms-full.txt): Background, beliefs, notes, and dated archive.
+- [Insights](https://balamenon.com/insights.html): Notes, beliefs, and rules of thumb distilled from Substack, Drive notes, and X.
+- [Full dossier](https://balamenon.com/llms-full.txt): Background, philosophy, rules of thumb, and dated archive.
 
 ## Key beliefs
 
-- Your own life shouldn't sit unindexed on your phone; private memory belongs on hardware you already own.
-- Centralization in computing is temporary; personal context shouldn't be rented back per token.
-- The product of AI is agency, not intelligence.
-- Fixing the web means fixing incentives, not cloning feeds.
-- Authenticity is self-risk; a `soul.md` prompt is a costume, not a soul.
-- Most "AI problems" are plumbing problems.
-- Constraints force cleaner design. 0 to 1 is painting; 1 to 100 is sculpting.
+- Raw intelligence is a commodity; instinct (taste, judgment, lived context) is the scarcity.
+- Incentives always win; privacy theater is a policy promise, local hardware is a physics guarantee.
+- The web is moving from attention to agency: people will authorize outcomes, not clicks.
+- Utility beats ideology; eliminate the empty-state death spiral; stay close to the metal.
+- Every city runs a different status engine; people decide with gut trust before logic.
+- Live the questions; act with full intensity, detach from the outcome; take radical ownership.
 
 ## Links
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'sha256-12muewdZYU0PAUUcIJkNzjiHUhtNNR7NjGgF1cWqudo='; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; script-src 'sha256-JyEZVw5Ccf7DKLqrmTAH8rtvj9Y1f6yBQxpNDOfdIX8='; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <title>Insights &mdash; Bala Menon</title>
@@ -63,7 +63,7 @@
     a:visited { color: #551A8B; }
     footer { margin-top: 2.5rem; font-size: 0.875rem; color: #555; }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://balamenon.com/#website","url":"https://balamenon.com/","name":"Bala Menon","publisher":{"@id":"https://balamenon.com/#person"},"inLanguage":"en-US"},{"@type":"Person","@id":"https://balamenon.com/#person","name":"Bala Menon","url":"https://balamenon.com/","jobTitle":"Founder","worksFor":{"@id":"https://balamenon.com/#ondevice"},"sameAs":["https://x.com/balamuralimenon","https://github.com/balamenon","https://ondeviceguy.substack.com","https://balamenon.substack.com","https://medium.com/@balamenon"]},{"@type":"Organization","@id":"https://balamenon.com/#ondevice","name":"Ondevice","url":"https://ondevice.xyz","founder":{"@id":"https://balamenon.com/#person"}},{"@type":"CollectionPage","@id":"https://balamenon.com/insights.html#webpage","url":"https://balamenon.com/insights.html","name":"Insights — Bala Menon","description":"Notes by Bala Menon on local-first AI, edge computing, and AI economics.","dateModified":"2026-12-26T07:25:00Z","inLanguage":"en-US","isPartOf":{"@id":"https://balamenon.com/#website"},"author":{"@id":"https://balamenon.com/#person"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://balamenon.com/#website","url":"https://balamenon.com/","name":"Bala Menon","publisher":{"@id":"https://balamenon.com/#person"},"inLanguage":"en-US"},{"@type":"Person","@id":"https://balamenon.com/#person","name":"Bala Menon","url":"https://balamenon.com/","jobTitle":"Founder","worksFor":{"@id":"https://balamenon.com/#ondevice"},"sameAs":["https://x.com/balamuralimenon","https://github.com/balamenon","https://ondeviceguy.substack.com","https://balamenon.substack.com","https://medium.com/@balamenon"]},{"@type":"Organization","@id":"https://balamenon.com/#ondevice","name":"Ondevice","url":"https://ondevice.xyz","founder":{"@id":"https://balamenon.com/#person"}},{"@type":"CollectionPage","@id":"https://balamenon.com/insights.html#webpage","url":"https://balamenon.com/insights.html","name":"Insights — Bala Menon","description":"Notes by Bala Menon on local-first AI, edge computing, and AI economics.","dateModified":"2026-12-26T18:45:00Z","inLanguage":"en-US","isPartOf":{"@id":"https://balamenon.com/#website"},"author":{"@id":"https://balamenon.com/#person"}}]}</script>
 </head>
 <body>
   <main id="maincontent">
@@ -71,39 +71,53 @@
     <h1>Insights</h1>
     <p>Short notes distilled from my <a href="https://ondeviceguy.substack.com">Substack</a>, Drive notes, and <a href="https://x.com/balamuralimenon">X</a>.</p>
 
-    <h2 id="local-ai">On local AI and owning your context:</h2>
+    <h2 id="local-ai">On intelligence, instinct, and personal sovereignty:</h2>
     <ul>
+      <li>Raw intelligence is becoming a commodity. Instinct is the new scarcity.
+        <ul>
+          <li>Intellect (System 2) is rentable over an API for pennies.</li>
+          <li>Instinct (System 1)&mdash;taste, judgment, lived context&mdash;can't be rented from a cloud server.</li>
+          <li>Cloud LLMs default to the global average. The right answer is the one that fits <em>you</em>.</li>
+        </ul>
+      </li>
       <li>Centralization in computing is always temporary. (<a href="https://ondeviceguy.substack.com/p/the-internet-of-intelligence-a-thesis">The Internet of Intelligence</a>)
         <ul>
           <li>Autonomous loops want ~42ms. Cloud round-trips take 200&ndash;300ms.</li>
-          <li>Cloud inference at 10M daily users burns millions a month.</li>
-          <li>Offline still happens.</li>
+          <li>Cloud inference at 10M daily users burns millions a month, and offline still happens.</li>
+          <li>You already paid for the silicon in your pocket and on your desk. It sits idle every night while you sleep.</li>
+        </ul>
+      </li>
+      <li>Privacy theater is a policy promise. Architectural sovereignty is a physics guarantee.
+        <ul>
+          <li>If your data never leaves your hardware, nobody has to be trusted not to abuse it.</li>
+          <li>Local data vaults turn platforms from landlords into utilities. (<a href="https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free">When The Internet Stops Being Free</a>)</li>
         </ul>
       </li>
       <li>The internet makes you the API between silos. Copying state across tabs shouldn't be your job.</li>
-      <li>Decouple the engine from the memory.
+      <li>Decouple the engine from the memory. You should be able to switch models without re-introducing yourself.</li>
+      <li>Not every memory should last forever. Knowing what expires matters as much as remembering what stays.</li>
+      <li>Static prompt stuffing can't replace tacit memory built over time.</li>
+      <li>Technology should work for you, not at you.
         <ul>
-          <li>Reasoning models are becoming commodities. Your personal context isn't.</li>
-          <li>Bring the model to the data, not the data to the model.</li>
+          <li>Chat boxes shift the burden onto you to remember, frame, and prompt.</li>
+          <li>Good personal software is ambient, zero-prompt, and requires no folders or tagging.</li>
+          <li>Good tools protect cognitive autonomy; bad ones create dependency.</li>
         </ul>
       </li>
-      <li>Not every memory should last forever. Knowing what expires matters as much as remembering what stays.</li>
-      <li>Local data vaults turn platforms from landlords into utilities. (<a href="https://ondeviceguy.substack.com/p/when-the-internet-stops-being-free">When The Internet Stops Being Free</a>)</li>
-      <li>Static prompt stuffing can't replace tacit memory built over time.</li>
     </ul>
 
     <h2 id="ai-business-models">On AI economics and incentives:</h2>
     <ul>
+      <li>Incentives always win. A system serves whoever pays for its electricity.</li>
       <li>You can't compete with free. (<a href="https://x.com/balamuralimenon/status/1964101073255403618">X post</a>, <a href="https://ondeviceguy.substack.com/p/ai-wont-make-money-selling-itself">Substack</a>)
         <ul>
           <li>Selling chatbot subscriptions is selling tickets to watch a rocket launch. (<a href="https://ondeviceguy.substack.com/p/what-the-hell-is-an-ai-business-model">Substack</a>)</li>
           <li>The product of AI isn't intelligence. It's agency. (<a href="https://x.com/balamuralimenon/status/2010978753586086129">The AI Monetization Blueprint</a>)</li>
         </ul>
       </li>
-      <li>Monetize the action, not the answer.
+      <li>The web is moving from attention to agency. People won't authorize clicks; they'll authorize outcomes.
         <ul>
-          <li>Native ads fund free access.</li>
-          <li>Actions pay on confirmed outcomes, not clicks.</li>
+          <li>Native ads fund free access. Actions pay on confirmed outcomes, not clicks.</li>
           <li>Headless, agent-only B2B APIs are the picks and shovels.</li>
         </ul>
       </li>
@@ -115,14 +129,43 @@
           <li>If you're building better discovery incentives, <a href="/#contact">reach out</a>.</li>
         </ul>
       </li>
-    </ul>
-
-    <h2 id="software-engineering">On software, tools, and cost:</h2>
-    <ul>
       <li id="long-term-decisions">AI isn't being democratized. It's being rented. (<a href="https://ondeviceguy.substack.com/p/access-is-not-enough">Access is not enough</a>)
         <ul>
           <li>Search was free. Education charged once. AI follows you home with a token bill.</li>
           <li>Learning HTML on dial-up was cheap once you disconnected. Metered curiosity changes the math. (<a href="https://ondeviceguy.substack.com/p/the-permission-no-one-gave-me-and">The Permission No One Gave Me</a>)</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2 id="software-engineering">On building products and companies:</h2>
+    <ul>
+      <li>Don't build a tool. Build an augmentative system. (<a href="https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b">Building the next Google</a>)
+        <ul>
+          <li>Great products progress: efficiency driver &rarr; essential service &rarr; extension of identity.</li>
+        </ul>
+      </li>
+      <li>Utility beats ideology every time.
+        <ul>
+          <li>People don't switch because of a privacy lecture.</li>
+          <li>Make the sovereign version meaningfully better in under 90 seconds, and adoption takes care of itself.</li>
+        </ul>
+      </li>
+      <li>Eliminate the empty-state death spiral.
+        <ul>
+          <li>Show value before asking for logins, setup, or trust.</li>
+          <li>If a user has to read your architecture diagram to care, you've lost. Hide the machinery; ship the feeling.</li>
+        </ul>
+      </li>
+      <li>Build one atomic product, not a holding company.
+        <ul>
+          <li>Five parallel bets dilute a lean team into five mediocre outcomes.</li>
+          <li>Win one effortless daily habit first; everything else plugs in later.</li>
+        </ul>
+      </li>
+      <li>Stay close to the metal.
+        <ul>
+          <li>Strategy without implementation decays into slide decks. Real constraints expose what abstractions hide.</li>
+          <li>Small, high-agency teams beat bloated orgs at a fraction of the burn.</li>
         </ul>
       </li>
       <li>Good engineers buy their own AI tools now, like carpenters. (<a href="https://ondeviceguy.substack.com/p/the-software-engineers-new-reality">The Software Engineer's New Reality</a>)
@@ -131,11 +174,54 @@
         </ul>
       </li>
       <li>Coding agents still need humans for specs, architecture, debugging, and shipping. (<a href="https://ondeviceguy.substack.com/p/fiverr-could-make-the-robotaxi-for">Fiverr assembly line</a>)</li>
+      <li>One year on the ground with real users beats ten years of armchair theorizing.</li>
+      <li>0 to 1 is painting. 1 to 100 is sculpting.</li>
+      <li>Laziness drives good design: same output, strictly less input.</li>
+      <li>Business-model&ndash;product fit matters as much as product-market fit.</li>
+      <li>New media start at the lowest viable bitrate (text) and climb up with bandwidth.</li>
       <li>Always picking the cheapest option maximizes regret. Judge outcomes and cost-per-use before price. (<a href="https://ondeviceguy.substack.com/p/the-hidden-cost-of-always-choosing">Cheapest option</a>)</li>
     </ul>
 
-    <h2 id="credibility">On credibility and being human:</h2>
+    <h2 id="strategy">On agency, strategy, and attention:</h2>
     <ul>
+      <li>Taste and conviction beat discounts and consensus.
+        <ul>
+          <li>Design by committee regresses to the mean.</li>
+          <li>Most people optimize for looking smart to peers instead of being right in reality.</li>
+        </ul>
+      </li>
+      <li>Own your narrative. Go direct.
+        <ul>
+          <li>Nobody else has your conviction, so filtering new ideas through intermediaries distorts them.</li>
+          <li>Spread conviction from the inside out: yourself, your builders, your earliest believers.</li>
+        </ul>
+      </li>
+      <li>Every problem is a systems design problem&mdash;including your own mind.
+        <ul>
+          <li>Willpower is unreliable. Design defaults and loops that make the right choice effortless.</li>
+          <li>Quarantine shiny new ideas for 72 hours. If it still burns after three days, put it on the calendar.</li>
+        </ul>
+      </li>
+      <li>Guard your signal-to-noise ratio.
+        <ul>
+          <li>Sleep, attention, and mental bandwidth are the substrate of judgment.</li>
+          <li>Unsubscribe aggressively. Read physical books; ideas that survived decades beat afternoon hot takes.</li>
+        </ul>
+      </li>
+      <li>Persistence with a dash of mad optimism compounds. You have to be willing to look wrong for a while to be early.</li>
+      <li>An insight helps you once. A system helps you repeatedly.</li>
+      <li>Venture funds should build thesis-validating assets, not just pick decks.</li>
+    </ul>
+
+    <h2 id="credibility">On human nature, status, and credibility:</h2>
+    <ul>
+      <li>Every city runs a different status engine. Learn the operating system before you play.
+        <ul>
+          <li>Status is hyper-local: pedigree in one place, institutional access in another, counter-signaling in another, utility in another.</li>
+          <li>Moving countries and industries shows you which rules are physics and which are local theater.</li>
+        </ul>
+      </li>
+      <li>People decide with gut trust long before logic. If they don't trust you, no spreadsheet saves you.</li>
       <li>Authenticity is self-risk. (<a href="https://x.com/balamuralimenon/status/2025274745017827562">AI can fake a soul</a>, <a href="https://ondeviceguy.substack.com/p/fleeting-thoughts-on-authenticity-b21">Substack</a>)
         <ul>
           <li>A <code>soul.md</code> prompt is a costume, not a soul. An LLM has nothing to lose.</li>
@@ -149,19 +235,13 @@
         </ul>
       </li>
       <li>Idea cultures outlast status cultures. (<a href="https://ondeviceguy.substack.com/p/the-relevance-trap">The relevance trap</a>)</li>
+      <li>Good personalization should widen curiosity, not trap people in outrage loops.</li>
       <li>The archive is not the life. Make new stories instead of managing old ones. (<a href="https://ondeviceguy.substack.com/p/your-best-stories-should-not-already">Your best stories</a>)</li>
       <li>Keep going. (<a href="https://ondeviceguy.substack.com/p/a-promise-to-the-braver-you">A Promise to the Braver You</a>)</li>
     </ul>
 
-    <h2 id="healthcare-and-distribution">On building, plumbing, and India:</h2>
+    <h2 id="healthcare-and-distribution">On plumbing, India, and guardrails:</h2>
     <ul>
-      <li>0 to 1 is painting. 1 to 100 is sculpting.</li>
-      <li>Laziness drives good design: same output, strictly less input.</li>
-      <li>Business-model&ndash;product fit matters as much as product-market fit.</li>
-      <li>New media start at the lowest viable bitrate (text) and climb up with bandwidth.</li>
-      <li>Great companies go: efficiency driver &rarr; essential service &rarr; augmentative system. (<a href="https://medium.com/@balamenon/how-to-think-about-building-the-next-google-e889bdf3d56b">Building the next Google</a>)</li>
-      <li>Venture funds should build thesis-validating assets, not just pick decks.</li>
-      <li>An insight helps you once. A system helps you repeatedly.</li>
       <li>Healthcare's bottleneck isn't AI. It's sensor cost, silos, and unstandardized metrics. (<a href="https://ondeviceguy.substack.com/p/forget-ai-healthcares-real-problem">Forget AI</a>)
         <ul>
           <li>Every extra form field costs real minutes a day on the ground.</li>
@@ -174,6 +254,28 @@
         </ul>
       </li>
       <li>Guardrails matter more than vibes. (<a href="https://ondeviceguy.substack.com/p/the-republics-guardrail">The Republic's Guardrail</a>)</li>
+    </ul>
+
+    <h2 id="philosophy">On philosophy and inner clarity:</h2>
+    <ul>
+      <li>Live the questions. Forcing premature answers produces brittle lives and shallow work.</li>
+      <li>Act with full intensity; detach from ego-clinging to the outcome. The work is yours; the applause and timing are not.</li>
+      <li>Take radical ownership. When something goes wrong, trace it back to your own desk first. Blame is a sedative.</li>
+      <li>Show up for the people who matter. Ambition means little if you forget who you're building a life for.</li>
+    </ul>
+
+    <h2 id="rules-of-thumb">Rules of thumb:</h2>
+    <ul>
+      <li>Time is the real scarcity; friction is the real enemy.</li>
+      <li>Ship the proof, not the deck.</li>
+      <li>Open standards for infrastructure; ruthless simplicity for interfaces.</li>
+      <li>Never confuse motion with progress, or engagement with trust.</li>
+      <li>If a product needs a tutorial to feel useful, the design isn't finished.</li>
+      <li>High-conviction yeses; fast, clean nos.</li>
+      <li>Protect your mornings, your sleep, and your quiet hours like production infrastructure.</li>
+      <li>Study how things actually work under the hood&mdash;silicon, status, or your own habits.</li>
+      <li>Build things that compound while you sleep.</li>
+      <li>Keep updating your map; stay grounded in who you are.</li>
     </ul>
 
     <h2 id="archive-heading">Archive:</h2>
